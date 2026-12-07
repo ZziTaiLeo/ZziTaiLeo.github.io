@@ -1,0 +1,21 @@
+---
+title: ZziTaiLeo 的系统化学习与论文笔记
+date: 2026-12-07
+---
+
+欢迎来到我的个人知识库，这里基于 **Quartz** 与双向链接持续沉淀论文精读、Overview Pipeline 拆解、交互 Q&A 思考和跨论文概念卡片。
+
+## 核心入口
+
+- [[plan|学习计划与阅读队列]] — 当前学习路线图、待读/在读/已完成论文与复习追踪
+- **论文精读（`papers/`）** — 每篇论文的结构化 Overview、原文 Pipeline 图解与交互 Q&A
+- **核心概念（`concepts/`）** — 跨论文提炼、可持续复用的概念卡片（可在右侧知识图谱查看关联）
+
+## 近期论文笔记
+
+- [[papers/2026-12-07-z-image|Z-Image: Single-Stream DiT 高效文生图基座模型]] — `arXiv:2511.22699`（🔄 Stage 1 Overview & Pipeline 已就绪，待 Stage 2 深度 Q&A）
+
+## 核心概念卡片
+
+- [[concepts/Single-Stream DiT|Single-Stream DiT（单流多模态扩散 Transformer）]]
+- [[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR（解耦分布匹配蒸馏与强化学习融合）]]

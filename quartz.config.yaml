@@ -1,0 +1,18 @@
+extends: default
+configuration:
+  pageTitle: ZziTaiLeo 知识库
+  pageTitleSuffix: " | 学习与论文笔记"
+  locale: zh-CN
+  baseUrl: zzitaileo.github.io
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - .licenses
+plugins:
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/ZziTaiLeo
+        学习计划: /plan
