@@ -33,3 +33,10 @@
    - 每次开始前先 `git pull --rebase`
    - 新增或更新笔记后 `git add . && git commit -m "notes: ..." && git push`
    - 无需本地安装 Node / Quartz，GitHub Actions 会在约 1 分钟内自动完成构建并发布到 `https://ZziTaiLeo.github.io`。
+
+## 致谢与参考（Credits & References）
+
+本知识库与配套的 `paper-study-system` 工作流受益并参考了以下开源项目与理念：
+- [jackyzha0/quartz](https://github.com/jackyzha0/quartz) & [quartz-community/action](https://github.com/quartz-community/action) — 静态数字花园渲染、双向链接、知识图谱与 GitHub Actions 零环境构建
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Obsidian 开放 Markdown 规范、YAML Properties 与 Callout 语法
+- [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) — 基于 Andrej Karpathy 的 LLM Wiki 模式，启发了概念卡片增量编译与 Wiki 健康检查（Lint）流程

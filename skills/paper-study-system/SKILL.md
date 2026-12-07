@@ -19,12 +19,12 @@ description: >-
 
 ## Configuration
 
-- **Local Quartz Repo**: `/Users/snow/.gemini/antigravity/scratch/ZziTaiLeo.github.io`
+- **Local Quartz Repo**: 优先使用当前打开的 `ZziTaiLeo.github.io` 工作区目录；若未打开工作区，则回退默认路径 `/Users/snow/.gemini/antigravity/scratch/ZziTaiLeo.github.io`（在其他电脑上直接将克隆后的仓库设为工作区即可零修改复用）
 - **GitHub Pages Site**: `https://ZziTaiLeo.github.io`
 - **Content Layout**:
   - `content/index.md` — 首页与近期学习动态
   - `content/plan.md` — 学习计划、阅读队列与复习追踪
-  - `content/catalog.md` — 论文多维分类索引（按类别、来源/机构、核心知识点归档）
+  - `content/catalog.md` — 论文四维分类索引（按发表时间、类别、来源/机构、核心知识点归档）
   - `content/papers/` — 每篇论文的结构化精读、Overview Pipeline 与 Q&A 笔记
   - `content/concepts/` — 沉淀的跨论文核心概念卡片（双向链接与知识图谱节点）
   - `content/surveys/` — 积累 3–5 篇同主题论文后自动编译的跨论文领域对比综述
@@ -92,7 +92,7 @@ description: >-
 
 4. **更新学习计划、分类索引与首页**
    - 更新 `content/plan.md`：更新论文状态、完成日期、一句话收获与复习建议。
-   - 更新 `content/catalog.md`：按「类别（生成/编辑/LLM 等）」「来源/机构」「核心知识点」三维度归档新论文，并在笔记 Frontmatter 中打好对应的层级标签（`类别/...`、`来源/...`、`知识点/...`）。
+   - 更新 `content/catalog.md`：按「发表时间（年/月）」「类别（生成/编辑/LLM 等）」「来源/机构」「核心知识点」四维度归档新论文，并在笔记 Frontmatter 中打好 `published` 字段与层级标签（`时间/YYYY`、`类别/...`、`来源/...`、`知识点/...`）。
    - 更新 `content/index.md`：在「近期论文笔记」和「核心概念卡片」中加入双向链接。
 
 5. **Wiki 健康检查（Lint）与多端安全推送**
