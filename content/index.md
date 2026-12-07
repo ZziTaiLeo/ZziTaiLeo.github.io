@@ -3,11 +3,12 @@ title: ZziTaiLeo 知识库
 ---
 
 <style>
+.content-meta { display: none !important; }
 .kb-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
-  margin: 18px 0 28px;
+  margin: 16px 0 28px;
 }
 @media (max-width: 640px) {
   .kb-grid { grid-template-columns: 1fr; }
@@ -17,16 +18,21 @@ title: ZziTaiLeo 知识库
   flex-direction: column;
   justify-content: space-between;
   padding: 16px 18px;
-  border-radius: 12px;
+  border-radius: 14px;
   border: 1px solid var(--lightgray);
-  background: color-mix(in srgb, var(--lightgray) 28%, transparent);
+  background: color-mix(in srgb, var(--light) 65%, #ffffff 35%);
+  box-shadow: 0 2px 10px rgba(36, 52, 71, 0.05);
   text-decoration: none !important;
-  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+:root[saved-theme="dark"] .kb-cat {
+  background: color-mix(in srgb, var(--light) 82%, #ffffff 18%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
 }
 .kb-cat:hover {
   transform: translateY(-2px);
   border-color: var(--secondary);
-  background: color-mix(in srgb, var(--secondary) 10%, transparent);
+  box-shadow: 0 6px 18px rgba(59, 118, 168, 0.14);
 }
 .kb-cat-head {
   display: flex;
@@ -35,16 +41,16 @@ title: ZziTaiLeo 知识库
   margin-bottom: 6px;
 }
 .kb-cat-title {
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--dark);
 }
 .kb-badge {
   font-size: 0.72rem;
   font-weight: 600;
-  padding: 2px 8px;
+  padding: 2px 9px;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--secondary) 16%, transparent);
+  background: var(--highlight);
   color: var(--secondary);
 }
 .kb-cat-sub {
@@ -60,23 +66,29 @@ title: ZziTaiLeo 知识库
 .kb-paper-card {
   display: flex;
   flex-direction: column;
-  border-radius: 12px;
+  border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--lightgray);
-  background: color-mix(in srgb, var(--lightgray) 20%, transparent);
+  background: color-mix(in srgb, var(--light) 65%, #ffffff 35%);
+  box-shadow: 0 2px 10px rgba(36, 52, 71, 0.05);
   text-decoration: none !important;
-  transition: transform 0.16s ease, border-color 0.16s ease;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+:root[saved-theme="dark"] .kb-paper-card {
+  background: color-mix(in srgb, var(--light) 82%, #ffffff 18%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.26);
 }
 .kb-paper-card:hover {
   transform: translateY(-3px);
   border-color: var(--secondary);
+  box-shadow: 0 8px 22px rgba(59, 118, 168, 0.16);
 }
 .kb-paper-thumb {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: contain;
-  background: #ffffff;
-  padding: 8px;
+  background: #f2f6fa;
+  padding: 10px;
   box-sizing: border-box;
   margin: 0 !important;
   border-bottom: 1px solid var(--lightgray);
@@ -85,7 +97,7 @@ title: ZziTaiLeo 知识库
   padding: 14px 16px;
 }
 .kb-paper-title {
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: 700;
   color: var(--dark);
   margin-bottom: 8px;
@@ -100,13 +112,15 @@ title: ZziTaiLeo 知识库
   padding: 2px 8px;
   border-radius: 6px;
   border: 1px solid var(--lightgray);
-  color: var(--darkgray);
+  color: var(--gray);
 }
-.kb-bar {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 10px;
+.kb-pill-status {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--tertiary) 15%, transparent);
+  color: var(--tertiary);
 }
 </style>
 
@@ -152,7 +166,7 @@ title: ZziTaiLeo 知识库
         <span class="kb-pill">2025-11</span>
         <span class="kb-pill">Alibaba</span>
         <span class="kb-pill">8 NFE 蒸馏</span>
-        <span class="kb-pill">🔄 精读中</span>
+        <span class="kb-pill-status">精读中</span>
       </div>
     </div>
   </a>

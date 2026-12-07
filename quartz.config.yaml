@@ -9,6 +9,34 @@ configuration:
     - templates
     - .obsidian
     - .licenses
+  theme:
+    fontOrigin: googleFonts
+    cdnCaching: true
+    typography:
+      header: Inter
+      body: Inter
+      code: JetBrains Mono
+    colors:
+      lightMode:
+        light: "#f4f7fa"
+        lightgray: "#dce4ed"
+        gray: "#6c7c90"
+        darkgray: "#334155"
+        dark: "#1e2733"
+        secondary: "#3b76a8"
+        tertiary: "#2f8f9d"
+        highlight: "rgba(59, 118, 168, 0.12)"
+        textHighlight: "rgba(136, 192, 208, 0.35)"
+      darkMode:
+        light: "#1b222c"
+        lightgray: "#2e3948"
+        gray: "#8496ad"
+        darkgray: "#d8dee9"
+        dark: "#eceff4"
+        secondary: "#88c0d0"
+        tertiary: "#81a1c1"
+        highlight: "rgba(136, 192, 208, 0.15)"
+        textHighlight: "rgba(136, 192, 208, 0.25)"
 plugins:
   - source: "@quartz-community/explorer"
     enabled: true
