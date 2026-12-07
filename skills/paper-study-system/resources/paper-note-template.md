@@ -1,9 +1,16 @@
 ---
 title: "<论文简称与中文主题>"
 date: YYYY-MM-DD
+source: "<arXiv / CVPR-2026 / NeurIPS-2025 / Blog>"
+organization: "<机构或作者团队>"
+categories:
+  - "<图像生成 / 图像编辑 / LLM / 多模态 / RL>"
 tags:
-  - <topic-tag-1>
-  - <topic-tag-2>
+  - 类别/<大方向>
+  - 来源/<会议或平台>
+  - 来源/<机构>
+  - 知识点/<细分技术点1>
+  - 知识点/<细分技术点2>
 arxiv: "<arxiv-id>"
 status: completed
 ---
