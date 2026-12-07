@@ -2,80 +2,102 @@
 name: paper-study-system
 description: >-
   Structured end-to-end academic paper learning system with three stages:
-  (1) fetch and synthesize a clear paper overview plus tailored Q&A prompt checklist,
+  (1) fetch (TeX/HTML-first cascade) and synthesize a clear paper overview, pipeline,
+  and tailored Q&A prompt checklist,
   (2) conduct interactive Q&A to resolve doubts and record key insights, and
-  (3) compile structured Obsidian/Quartz 4 Markdown notes with bidirectional wiki-links,
-  update the study plan, and publish to the user's GitHub Pages site (ZziTaiLeo.github.io).
+  (3) fact-check against primary source, compile Obsidian/Quartz Markdown notes with
+  bidirectional wiki-links and cropped pipeline figures, lint the wiki, update the
+  study plan, and publish to ZziTaiLeo.github.io.
   Use whenever the user shares a paper (arXiv URL/ID, PDF, title) to study, asks to
-  analyze a paper with Q&A, or asks to organize/publish study notes to their github.io site.
+  analyze a paper with Q&A, asks to lint/synthesize the paper wiki, or asks to
+  organize/publish study notes to their github.io site.
 ---
 
-# Paper Study System (论文系统化学习与知识库发布)
+# Paper Study System (论文系统化学习与 LLM Wiki 知识库)
+
+融合社区高星实践（**Karpathy LLM Wiki + Obsidian + Quartz**、TeX/HTML 优先无损抓取、确定性脚本裁图、发布前原文事实核验 Gate 与 Wiki 健康检查）。
 
 ## Configuration
 
-- **Local Quartz 4 Repo**: `/Users/snow/.gemini/antigravity/scratch/ZziTaiLeo.github.io`
+- **Local Quartz Repo**: `/Users/snow/.gemini/antigravity/scratch/ZziTaiLeo.github.io`
 - **GitHub Pages Site**: `https://ZziTaiLeo.github.io`
 - **Content Layout**:
   - `content/index.md` — 首页与近期学习动态
   - `content/plan.md` — 学习计划、阅读队列与复习追踪
-  - `content/papers/` — 每篇论文的结构化精读与 Q&A 笔记
-  - `content/concepts/` — 沉淀的跨论文核心概念卡片（双向链接目标）
+  - `content/papers/` — 每篇论文的结构化精读、Overview Pipeline 与 Q&A 笔记
+  - `content/concepts/` — 沉淀的跨论文核心概念卡片（双向链接与知识图谱节点）
+  - `content/surveys/` — 积累 3–5 篇同主题论文后自动编译的跨论文领域对比综述
+  - `content/assets/<slug>/` — 从论文原文裁剪的高清架构/训练管线图
+- **Helper Scripts**:
+  - `scripts/crop_figure.py` — 确定性渲染与精准裁图（基于 `pdftoppm` + `sips`）
+  - `scripts/lint_wiki.py` — 检查断链 `[[wikilinks]]`、缺失图片、孤立概念卡与 Frontmatter
 
 ---
 
-## Stage 1: 获取论文 & 输出结构化 Overview + 常见 Q&A 清单
+## Stage 1: 无损获取论文 & 输出结构化 Overview + Pipeline + 常见 Q&A 清单
 
-1. **获取论文原文**
-   - 如果是 arXiv 链接或 ID：使用 `literature-search-arxiv` skill（遵守速率限制与引用/许可提示），抓取元数据并下载 PDF 或 HTML 全文到 `/tmp/paper-study/<arxiv-id>/`（避免污染知识库仓库）。
-   - 如果是本地 PDF 或其他来源：直接读取全文，必要时借助 `paper-processing` 或 `paper-finder`。
-   - 必须基于论文原文（包含方法细节、核心图表与实验数据），不要只看摘要臆测。
+1. **获取论文原文（TeX / HTML 优先，避免直接把超大 PDF 二进制喂给上下文）**
+   - **arXiv 论文抓取级联**：
+     1. 优先尝试 `literature-search-arxiv` 下载 HTML 或 LaTeX 源码（`--format html` 或 `download_paper_source.py`）到 `/tmp/paper-study/<arxiv-id>/` —— 可直接拿到无损公式源码与原始插图文件。
+     2. 若无 HTML/源码或需精准对照排版：下载 PDF 后**务必先用 `pdftotext paper.pdf paper.txt` 提取纯文本再分段阅读**，切勿直接对大体积 PDF 调用 `read_file`。
+     3. 需检查架构图/管线图时，用 `scripts/crop_figure.py render` 仅渲染目标页 PNG 查看。
+   - **本地 PDF**：同样先 `pdftotext` 提取文本，必要时结合 `paper-processing`。
+   - 必须基于论文全文（方法、公式、表格、消融与局限），禁止只看摘要臆测。
 
 2. **输出结构化 Overview**（简明清晰、先给直觉再给细节）：
-   - **元信息**：标题、作者/机构、发布时间、arXiv/原文链接、建议标签。
-   - **一句话核心结论（TL;DR）**：这篇论文最核心做了什么、取得了什么结果。
-   - **研究背景与核心痛点**：之前的方法卡在哪里？为什么这个问题重要？
-   - **核心方法与创新点**：用直觉解释关键机制、架构或核心公式（列出 2-4 个真正的创新点，而非堆砌术语）。
-   - **关键实验与结论**：列出最有说服力的定量结果与消融实验（Ablation）证明了什么。
-   - **局限性与边界条件**：作者承认或你识别出的局限、假设前提、计算/工程代价。
+   - **元信息**：标题、作者/机构、发布时间、arXiv/代码链接、建议标签。
+   - **一句话核心结论（TL;DR）**：最核心做了什么、关键量化结果。
+   - **研究背景与核心痛点**：现有方法卡在哪里？为什么重要？
+   - **核心方法与创新点**：用直觉解释关键机制、架构与核心公式（2–4 个真正创新点）。
+   - **关键实验与结论**：最有说服力的定量结果与消融实验。
+   - **局限性与边界条件**：作者承认或你识别出的局限、假设与隐性代价。
 
 3. **提供针对本论文的「常见 Q&A 提问清单」**
-   - 参考 [qa-checklist.md](./references/qa-checklist.md)，结合本篇论文的具体内容，精选 **5-8 个最有价值的切入问题**（按编号列出，方便用户直接回复编号或自由提问）。
+   - 参考 [qa-checklist.md](./references/qa-checklist.md)，结合本篇论文具体术语精选 **5–8 个高价值追问**（按编号列出，方便用户直接回复编号或自由提问）。
 
-4. **暂停并等待用户交互**：不要在用户还没消化 Overview 和提问前就直接写最终笔记并 push。明确提示用户看完 Overview 后可以直接挑编号提问或自由追问。
+4. **暂停并等待用户交互**：不要在用户还没消化 Overview 和提问前直接覆盖发布最终笔记。
 
 ---
 
 ## Stage 2: 交互式提问与深度拆解
 
 1. **忠实于原文的深度解答**
-   - 回答用户的每个问题时，尽量标明对应的论文 Section / Table / Figure / 公式，区分「论文原文结论」与「延伸分析/直觉类比」。
-   - 遇到复杂机制，用具体例子、小规模数值演算或 Mermaid 流程图帮助理解。
+   - 每个回答尽量注明论文对应 Section / Table / Figure / 公式，明确区分「原文证据」与「延伸类比/个人分析」。
+   - 复杂机制用具体例子、小规模数值演算或 Mermaid 流程图拆解。
 
 2. **隐式记录 Q&A 精华**
-   - 在对话中记住所有真正有价值的追问、用户的顿悟点、纠偏点与对比思考，准备在 Stage 3 提炼进笔记（整理成清晰可读的 Q&A 区块，而非杂乱的聊天流水账）。
+   - 追踪高价值追问、顿悟点、纠偏点与跨论文对比思考，准备在 Stage 3 提炼进笔记（整理为清晰的 Q&A Callout，而非杂乱流水账）。
 
 3. **收尾检验（可选）**
-   - 当用户表示基本看懂时，可主动询问是否需要 2-3 个费曼自测题，或者直接进入 Stage 3 归档发布。
+   - 当用户表示基本看懂时，可询问是否来 2–3 道费曼自测题，或直接进入 Stage 3 归档发布。
 
 ---
 
-## Stage 3: 编译笔记、更新学习计划 & 发布到 `github.io`
+## Stage 3: 原文核验、编译笔记、Wiki Lint & 发布到 `github.io`
 
 当用户示意「整理笔记 / 归档 / 发到 github.io」时执行：
 
-1. **生成论文笔记**
-   - 按 [paper-note-template.md](./resources/paper-note-template.md) 创建 `content/papers/<YYYY-MM-DD>-<slug>.md`。
-   - 内容必须包含：Frontmatter（title, date, tags, arxiv, status）、**全链路 Overview Pipeline（Mermaid 流程图 + 从原文 PDF 裁剪并嵌入 `content/assets/<slug>/` 的核心架构/训练管线图）**、Overview 精华、Stage 2 的精选交互 Q&A 记录（使用 Quartz/Obsidian Callout 语法 `> [!question]` / `> [!tip]`）、关键概念的双向链接 `[[concepts/<概念名>]]`、个人收获与后续跟进。
+1. **发布前原文事实核验 Gate（防幻觉）**
+   - 写盘前逐项核对关键数字（参数量、算力、Benchmark 得分、排名）、公式符号和消融结论是否与提取的原文文本一致。
+   - 检查 Obsidian/Quartz KaTeX 兼容性：正文与表格中的货币 `$` 避免裸写触发公式解析（改用 `USD` 或转义）。
 
-2. **沉淀核心概念页（LLM Wiki 增量编译）**
-   - 从本篇论文中挑选 1-3 个值得跨论文复用的核心概念，在 `content/concepts/<概念名>.md` 中创建或补充条目，并反向链接到这篇论文 `[[papers/<filename>|论文简称]]`。
+2. **生成论文笔记 + 嵌入 Overview Pipeline**
+   - 按 [paper-note-template.md](./resources/paper-note-template.md) 创建或更新 `content/papers/<YYYY-MM-DD>-<slug>.md`。
+   - 必须包含：**端到端 Mermaid Overview Pipeline 流程图** + 使用 `scripts/crop_figure.py` 裁剪保存至 `content/assets/<slug>/` 的原文核心架构/管线图（如适用）、Overview 精华、Stage 2 精选交互 Q&A（使用 `> [!question]` / `> [!tip]` Callout）、双向链接 `[[concepts/<概念名>]]`。
 
-3. **更新学习计划与首页索引**
-   - 更新 `content/plan.md`：将该论文标记为已完成（或需要二刷），记录完成日期、一句话收获和下次复习建议。
-   - 更新 `content/index.md`：在「近期论文笔记」和「核心概念卡片」中加入新笔记的双向链接。
+3. **增量编译核心概念页 & 领域综述（LLM Wiki 模式）**
+   - 从本篇论文提炼 1–3 个跨论文复用的核心概念，在 `content/concepts/<概念名>.md` 创建或补充，并反向链接 `[[papers/<filename>|论文简称]]`。
+   - 当同一主题积累达到 **3–5 篇**论文时，主动提议在 `content/surveys/` 生成一篇横向对比综述页。
 
-4. **多设备同步安全检查与推送**
-   - 写入或提交前先在仓库根目录执行 `git pull --rebase`（如有 remote），避免多台电脑同时更新造成冲突。
-   - 仓库采用 `quartz-community/action@v1` 纯笔记架构，执行 `git status` 检查变更后，`git add`、`git commit -m "notes: add <paper-short-title>"`、`git push`，GitHub Actions 将自动构建并发布到 `https://ZziTaiLeo.github.io`。
-   - 向用户汇报已生成的本地文件路径、提交信息以及发布后的 `https://ZziTaiLeo.github.io` 访问路径。
+4. **更新学习计划与首页索引**
+   - 更新 `content/plan.md`：更新论文状态、完成日期、一句话收获与复习建议。
+   - 更新 `content/index.md`：在「近期论文笔记」和「核心概念卡片」中加入双向链接。
+
+5. **Wiki 健康检查（Lint）与多端安全推送**
+   - 运行健康检查确认零断链、零缺图：
+     ```bash
+     python3 ~/.gemini/config/skills/paper-study-system/scripts/lint_wiki.py /Users/snow/.gemini/antigravity/scratch/ZziTaiLeo.github.io/content
+     ```
+   - 同步 Skill 到仓库副本 `skills/paper-study-system/`（如有改动）。
+   - 多设备防冲突：先 `git pull --rebase`（如有 remote），再 `git status` → `git add` → `git commit -m "notes: add <paper-short-title>"` → `git push`（由 `quartz-community/action@v1` 自动构建部署）。
+   - 向用户汇报更新的本地文件路径、Lint 结果、提交哈希与 `https://ZziTaiLeo.github.io` 访问地址。
