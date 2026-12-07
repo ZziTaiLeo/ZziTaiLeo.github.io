@@ -26,4 +26,4 @@ tags:
 
 ## 相关论文
 
-- [[papers/generation/2026-12-07-z-image|Z-Image (arXiv:2511.22699)]] — 将 D-DMD 与 DMDR 组合用于构建 8 步推理的 `Z-Image-Turbo`，在保持低延迟的同时超越 100 步 SFT 教师模型的主观观感。
+- [[image-generation/2026-12-07-z-image|Z-Image (arXiv:2511.22699)]] — 将 D-DMD 与 DMDR 组合用于构建 8 步推理的 `Z-Image-Turbo`，在保持低延迟的同时超越 100 步 SFT 教师模型的主观观感。

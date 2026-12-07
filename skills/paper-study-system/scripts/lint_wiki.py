@@ -51,7 +51,7 @@ def main() -> None:
       else:
         if target.startswith("concepts/"):
           referenced_concepts.add(target.split("/", 1)[1])
-        elif "papers" in f.parts:
+        elif f.parent.name in {"image-generation", "image-editing", "llm", "multimodal", "papers"}:
           referenced_concepts.add(target)
 
     for match in IMG_RE.finditer(cleaned):

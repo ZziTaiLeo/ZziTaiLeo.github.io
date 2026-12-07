@@ -1,7 +1,7 @@
 extends: default
 configuration:
   pageTitle: ZziTaiLeo 知识库
-  pageTitleSuffix: " | 论文与系统学习"
+  pageTitleSuffix: " | AI 论文与图谱"
   locale: zh-CN
   baseUrl: zzitaileo.github.io
   ignorePatterns:
@@ -13,9 +13,9 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: 知识库目录
+      title: 知识库
       folderClickBehavior: link
-      folderDefaultState: open
+      folderDefaultState: collapsed
       useSavedState: false
   - source: "@quartz-community/graph"
     enabled: true

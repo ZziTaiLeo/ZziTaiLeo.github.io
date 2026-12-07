@@ -25,7 +25,7 @@ description: >-
   - `content/index.md` — 首页与近期学习动态
   - `content/plan.md` — 学习计划、阅读队列与复习追踪
   - `content/catalog.md` — 论文四维分类索引（按发表时间、类别、来源/机构、核心知识点归档）
-  - `content/papers/<category>/` — 按大方向分文件夹归档的论文精读（如 `generation/`、`llm/`、`multimodal/`，每个文件夹内有 `index.md` 设置中文目录名；论文 `title` 控制在 18 字以内避免侧栏换行）
+  - `content/<category>/` — 顶层按大方向分文件夹归档论文（如 `image-generation/`、`image-editing/`、`llm/`、`multimodal/`），左侧栏默认折叠只展示类别，避免文章列表堆砌成密密麻麻的文字墙；每个类别的 `index.md` 以**视觉卡片画廊（带架构/管线缩略图 + 精简标签胶囊）**呈现论文
   - `content/concepts/` — 沉淀的跨论文核心概念卡片（双向链接与知识图谱节点）
   - `content/surveys/` — 积累 3–5 篇同主题论文后自动编译的跨论文领域对比综述
   - `content/assets/<slug>/` — 从论文原文裁剪的高清架构/训练管线图
@@ -83,18 +83,18 @@ description: >-
    - 检查 Obsidian/Quartz KaTeX 兼容性：正文与表格中的货币 `$` 避免裸写触发公式解析（改用 `USD` 或转义）。
 
 2. **生成论文笔记 + 嵌入 Overview Pipeline**
-   - 先检查 `content/papers/` 下是否已有同 `arxiv` ID 的笔记；若已存在则执行**增量更新**（保留已有心得，补充 Q&A 与更新 `status`），避免覆盖。
-   - 按 [paper-note-template.md](./resources/paper-note-template.md) 创建或更新 `content/papers/<category>/<YYYY-MM-DD>-<slug>.md`（侧栏 `title` 保持简短单行，如 `Z-Image (6B 单流 DiT)`）。
-   - 必须包含：**端到端 Mermaid Overview Pipeline 流程图** + 使用 `scripts/crop_figure.py` 裁剪保存至 `content/assets/<slug>/` 的原文核心架构/管线图（注意相对路径 `../../assets/<slug>/...`）、Overview 精华、Stage 2 精选交互 Q&A（使用 `> [!question]` / `> [!tip]` Callout）、双向链接 `[[concepts/<概念名>]]`。
+   - 先检查 `content/` 各分类目录下是否已有同 `arxiv` ID 的笔记；若已存在则执行**增量更新**（保留已有心得，补充 Q&A 与更新 `status`），避免覆盖。
+   - 按 [paper-note-template.md](./resources/paper-note-template.md) 创建或更新 `content/<category>/<YYYY-MM-DD>-<slug>.md`（侧栏 `title` 保持简短单行，如 `Z-Image (6B 单流 DiT)`）。
+   - 必须包含：**端到端 Mermaid Overview Pipeline 流程图** + 使用 `scripts/crop_figure.py` 裁剪保存至 `content/assets/<slug>/` 的原文核心架构/管线图（相对路径 `../assets/<slug>/...`）、Overview 精华、Stage 2 精选交互 Q&A（使用 `> [!question]` / `> [!tip]` Callout）、双向链接 `[[concepts/<概念名>]]`。
 
 3. **增量编译核心概念页 & 领域综述（LLM Wiki 模式）**
    - 从本篇论文提炼 1–3 个跨论文复用的核心概念，在 `content/concepts/<概念名>.md` 创建或补充，并反向链接 `[[papers/<filename>|论文简称]]`。
    - 当同一主题积累达到 **3–5 篇**论文时，主动提议在 `content/surveys/` 生成一篇横向对比综述页。
 
-4. **更新学习计划、分类索引、目录页与首页一览表**
+4. **更新学习计划、视觉画廊卡片、分类索引与首页**
    - 更新 `content/plan.md`：更新论文状态、完成日期、一句话收获与复习建议。
-   - 更新 `content/papers/<category>/index.md` 与 `content/catalog.md`：按「发表时间（年/月）」「类别（生成/编辑/LLM 等）」「来源/机构」「核心知识点」四维度归档新论文，并在笔记 Frontmatter 中打好 `published` 字段与层级标签（`时间/YYYY`、`类别/...`、`来源/...`、`知识点/...`）。
-   - 更新 `content/index.md`：在首页「论文一览」总表中新增/更新一行，并在「核心概念」中补充新概念卡（保持首页清爽，无多余代码块气泡）。
+   - 更新 `content/<category>/index.md`（追加一张带架构/管线封面的视觉论文卡片，跨多类别则同步挂入对应类别画廊）与 `content/catalog.md`（按发表时间、类别、来源/机构、核心知识点四维度归档，Frontmatter 填好 `published` 与层级标签）。
+   - 更新 `content/index.md`：更新顶部分类 Bento 卡片计数，在「论文画廊」追加视觉卡片，在「核心概念」中补充新概念卡（坚持视觉优先、少字清爽风格，严禁堆砌文字墙）。
 
 5. **Wiki 健康检查（Lint）与多端安全推送**
    - 运行健康检查确认零断链、零缺图：
