@@ -51,7 +51,7 @@ def main() -> None:
       else:
         if target.startswith("concepts/"):
           referenced_concepts.add(target.split("/", 1)[1])
-        elif f.parent.name == "papers":
+        elif "papers" in f.parts:
           referenced_concepts.add(target)
 
     for match in IMG_RE.finditer(cleaned):
@@ -65,6 +65,8 @@ def main() -> None:
   concepts_dir = content_dir / "concepts"
   if concepts_dir.exists():
     for c in sorted(concepts_dir.glob("*.md")):
+      if c.stem == "index":
+        continue
       if c.stem not in referenced_concepts:
         warnings.append(f"[orphan concept] concepts/{c.name} is not linked from any paper")
 

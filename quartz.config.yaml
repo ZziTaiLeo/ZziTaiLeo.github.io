@@ -1,7 +1,7 @@
 extends: default
 configuration:
   pageTitle: ZziTaiLeo 知识库
-  pageTitleSuffix: " | 学习与论文笔记"
+  pageTitleSuffix: " | 论文与系统学习"
   locale: zh-CN
   baseUrl: zzitaileo.github.io
   ignorePatterns:
@@ -10,10 +10,30 @@ configuration:
     - .obsidian
     - .licenses
 plugins:
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: 知识库目录
+      folderClickBehavior: link
+      folderDefaultState: open
+      useSavedState: false
+  - source: "@quartz-community/graph"
+    enabled: true
+    options:
+      localGraph:
+        depth: 2
+        showTags: true
+        opacityScale: 1
+        fontSize: 0.65
+      globalGraph:
+        showTags: true
+        opacityScale: 1
+        fontSize: 0.65
   - source: "@quartz-community/footer"
     enabled: true
     options:
       links:
-        GitHub: https://github.com/ZziTaiLeo
-        学习计划: /plan
+        GitHub: https://github.com/ZziTaiLeo/ZziTaiLeo.github.io
         分类索引: /catalog
+        学习计划: /plan
+        关于与致谢: /about

@@ -1,0 +1,8 @@
+---
+title: 概念卡片
+---
+
+从论文中提炼、可跨论文复用的核心技术概念（每张卡片通过双向链接关联到对应的精读论文）。
+
+- [[concepts/Single-Stream DiT|Single-Stream DiT]] — 单流早融合多模态扩散 Transformer
+- [[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR]] — 解耦分布匹配少步蒸馏与 RL 融合
