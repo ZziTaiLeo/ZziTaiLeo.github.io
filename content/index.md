@@ -129,6 +129,25 @@ title: ZziTaiLeo 知识库
   background: var(--highlight);
   color: var(--secondary);
 }
+.kb-review {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  margin: 10px 0 28px;
+  border-radius: 14px;
+  border: 1px solid var(--lightgray);
+  border-left: 4px solid var(--tertiary);
+  background: color-mix(in srgb, var(--light) 65%, #ffffff 35%);
+  text-decoration: none !important;
+}
+:root[saved-theme="dark"] .kb-review {
+  background: color-mix(in srgb, var(--light) 82%, #ffffff 18%);
+}
+.kb-review:hover { border-color: var(--secondary); }
+.kb-review-title { font-weight: 700; color: var(--dark); font-size: 0.98rem; }
+.kb-review-sub { font-size: 0.8rem; color: var(--gray); margin-top: 2px; }
 </style>
 
 <div class="kb-grid">
@@ -169,6 +188,16 @@ title: ZziTaiLeo 知识库
   </a>
 </div>
 
+## 📌 待复习
+
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">Z-Image · 12 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-09（第 1 轮）· 数据策略 6 题 · 模型架构 6 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
 ## 论文画廊
 
 <div class="kb-papers">
@@ -193,4 +222,4 @@ title: ZziTaiLeo 知识库
 
 ---
 
-[[catalog|四维分类索引]] · [[plan|学习计划]] · [[about|关于与致谢]]
+[[catalog|四维分类索引]] · [[plan|学习计划]] · [[review|复习总页]] · [[about|关于与致谢]]
