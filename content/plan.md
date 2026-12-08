@@ -17,6 +17,7 @@ title: 学习计划
 
 - [ ] **MOSS-Image**（OpenMOSS，[arXiv:2610.23374](https://arxiv.org/abs/2610.23374)）— 图像大模型横向对比：数据「只标注不过滤」、5B 单流 DiT、意图感知 Agentic PE
 - [ ] **复习 Z-Image**（读完 MOSS-Image 后，结合横向对比回顾）
+- [ ] **Boogu-Image-0.1**（[arXiv:2607.13125](https://arxiv.org/abs/2607.13125)）— 图像大模型横向对比：概念曝光阈值约 4,500 次、缺陷写进 caption、头部概念降采样
 - [ ] *(随时追加想读的论文或学习主题)*
 
 ## 已完成
