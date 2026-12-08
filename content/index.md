@@ -122,9 +122,23 @@ title: ZziTaiLeo 知识库
   background: color-mix(in srgb, var(--tertiary) 15%, transparent);
   color: var(--tertiary);
 }
+.kb-pill-date {
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--highlight);
+  color: var(--secondary);
+}
 </style>
 
 <div class="kb-grid">
+  <a class="kb-cat internal" href="./image-foundation/">
+    <div class="kb-cat-head">
+      <span class="kb-cat-title">🧱 图像大模型</span>
+      <span class="kb-badge">1 篇</span>
+    </div>
+    <span class="kb-cat-sub">数据策略 · 模型架构 · 评估策略</span>
+  </a>
   <a class="kb-cat internal" href="./image-generation/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">🎨 图像生成</span>
@@ -158,7 +172,7 @@ title: ZziTaiLeo 知识库
 ## 论文画廊
 
 <div class="kb-papers">
-  <a class="kb-paper-card internal" href="./image-generation/2026-12-07-z-image">
+  <a class="kb-paper-card internal" href="./image-foundation/2026-12-07-z-image">
     <img class="kb-paper-thumb" src="./assets/z-image/fig10-s3dit-architecture.png" alt="Z-Image S3-DiT Architecture" />
     <div class="kb-paper-body">
       <div class="kb-paper-title">Z-Image · 6B 单流 S3-DiT</div>
@@ -166,6 +180,7 @@ title: ZziTaiLeo 知识库
         <span class="kb-pill">2025-11</span>
         <span class="kb-pill">Alibaba</span>
         <span class="kb-pill">8 NFE 蒸馏</span>
+        <span class="kb-pill-date">📝 2026-12-07</span>
         <span class="kb-pill-status">精读中</span>
       </div>
     </div>

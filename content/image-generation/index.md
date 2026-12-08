@@ -14,10 +14,11 @@ title: 图像生成
 .kb-meta-row { display: flex; flex-wrap: wrap; gap: 6px; }
 .kb-pill { font-size: 0.72rem; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--lightgray); color: var(--gray); }
 .kb-pill-status { font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--tertiary) 15%, transparent); color: var(--tertiary); }
+.kb-pill-date { font-size: 0.72rem; padding: 2px 8px; border-radius: 6px; background: var(--highlight); color: var(--secondary); }
 </style>
 
 <div class="kb-papers">
-  <a class="kb-paper-card internal" href="./2026-12-07-z-image">
+  <a class="kb-paper-card internal" href="../image-foundation/2026-12-07-z-image">
     <img class="kb-paper-thumb" src="../assets/z-image/fig10-s3dit-architecture.png" alt="Z-Image S3-DiT Architecture" />
     <div class="kb-paper-body">
       <div class="kb-paper-title">Z-Image · 6B 单流 S3-DiT</div>
@@ -25,6 +26,7 @@ title: 图像生成
         <span class="kb-pill">2025-11</span>
         <span class="kb-pill">Alibaba</span>
         <span class="kb-pill">314K GPUh</span>
+        <span class="kb-pill-date">📝 2026-12-07</span>
         <span class="kb-pill-status">8 NFE</span>
       </div>
     </div>

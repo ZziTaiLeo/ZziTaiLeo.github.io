@@ -11,10 +11,12 @@ title: 学习计划
 
 | 论文 | 来源 | 开始日期 | 当前阶段 | 核心关注点 |
 | :--- | :--- | :---: | :--- | :--- |
-| [[image-generation/2026-12-07-z-image\|Z-Image (6B 单流 DiT)]] | [arXiv:2511.22699](https://arxiv.org/abs/2511.22699) | 2026-12-07 | 🔄 Stage 2 交互 Q&A | 单流 DiT、314K GPUh 数据基建、D-DMD + DMDR |
+| [[image-foundation/2026-12-07-z-image\|Z-Image (6B 单流 DiT)]] | [arXiv:2511.22699](https://arxiv.org/abs/2511.22699) | 2026-12-07 | 🔄 Stage 2 交互 Q&A（✅ 数据策略 → 下一步：模型架构） | 单流 DiT、314K GPUh 数据基建、D-DMD + DMDR |
 
 ## 待读队列
 
+- [ ] **MOSS-Image**（OpenMOSS，[arXiv:2610.23374](https://arxiv.org/abs/2610.23374)）— 图像大模型横向对比：数据「只标注不过滤」、5B 单流 DiT、意图感知 Agentic PE
+- [ ] **复习 Z-Image**（读完 MOSS-Image 后，结合横向对比回顾）
 - [ ] *(随时追加想读的论文或学习主题)*
 
 ## 已完成

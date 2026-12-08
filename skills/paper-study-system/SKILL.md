@@ -26,6 +26,8 @@ description: >-
   - `content/plan.md` — 学习计划、阅读队列与复习追踪
   - `content/catalog.md` — 论文四维分类索引（按发表时间、类别、来源/机构、核心知识点归档）
   - `content/<category>/` — 顶层按大方向分文件夹归档论文（如 `image-generation/`、`image-editing/`、`llm/`、`multimodal/`），左侧栏默认折叠只展示类别，避免文章列表堆砌成密密麻麻的文字墙；每个类别的 `index.md` 以**视觉卡片画廊（带架构/管线缩略图 + 精简标签胶囊）**呈现论文
+  - `content/image-foundation/` — **图像大模型（基座）专类**：笔记按「① 数据策略 → ② 模型架构 → ③ 评估策略」组织（训练与后训练单列），类别 `index.md` 维护同系列三维横向对比表，每读一篇新基座模型就补一列
+  - **笔记时间**：所有论文卡片（首页、类别画廊）除发表时间外，再加 `📝 <笔记日期>` 胶囊（`kb-pill-date`）；`catalog.md` 按时间表含「笔记时间」列；笔记 frontmatter 用 `date`（创建）+ `updated`（最近更新）
   - `content/concepts/` — 沉淀的跨论文核心概念卡片（双向链接与知识图谱节点）
   - `content/surveys/` — 积累 3–5 篇同主题论文后自动编译的跨论文领域对比综述
   - `content/assets/<slug>/` — 从论文原文裁剪的高清架构/训练管线图

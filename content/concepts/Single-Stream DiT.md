@@ -21,4 +21,4 @@ tags:
 
 ## 相关论文
 
-- [[image-generation/2026-12-07-z-image|Z-Image (arXiv:2511.22699)]] — 提出 6.15B 参数的 S3-DiT，以单流架构结合 3D Unified RoPE 与低秩条件投影，实现文生图与图像编辑统一建模。
+- [[image-foundation/2026-12-07-z-image|Z-Image (arXiv:2511.22699)]] — 提出 6.15B 参数的 S3-DiT，以单流架构结合 3D Unified RoPE 与低秩条件投影，实现文生图与图像编辑统一建模。
