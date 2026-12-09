@@ -192,8 +192,8 @@ title: ZziTaiLeo 知识库
 
 <a class="kb-review internal" href="./review">
   <div>
-    <div class="kb-review-title">Z-Image · 20 道自测题</div>
-    <div class="kb-review-sub">下一轮：2026-12-09（第 1 轮）· 数据策略 11 题 · 模型架构 6 题 · 训练 3 题</div>
+    <div class="kb-review-title">Z-Image · 23 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-09（第 1 轮）· 数据策略 11 题 · 模型架构 6 题 · 训练 3 题 · 评估 3 题</div>
   </div>
   <span class="kb-pill-status">去复习 →</span>
 </a>
@@ -210,7 +210,7 @@ title: ZziTaiLeo 知识库
         <span class="kb-pill">Alibaba</span>
         <span class="kb-pill">8 NFE 蒸馏</span>
         <span class="kb-pill-date">📝 2026-12-07</span>
-        <span class="kb-pill-status">精读中</span>
+        <span class="kb-pill-status">已精读</span>
       </div>
     </div>
   </a>

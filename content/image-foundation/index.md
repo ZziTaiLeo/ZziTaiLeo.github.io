@@ -32,7 +32,7 @@ title: 图像大模型
         <span class="kb-pill">2025-11</span>
         <span class="kb-pill">Alibaba</span>
         <span class="kb-pill-date">📝 2026-12-07</span>
-        <span class="kb-pill-status">精读中</span>
+        <span class="kb-pill-status">已精读</span>
       </div>
     </div>
   </a>
@@ -70,7 +70,7 @@ title: 图像大模型
 
 | 维度 | Z-Image | MOSS-Image |
 | :--- | :--- | :--- |
-| 人类偏好 | AA Arena 开源第 1（Elo 1,161）、Alibaba AI Arena、对 FLUX.2 GSB | *(待读)* |
-| 定量 Benchmark | CVTG-2K、LongText、OneIG、GenEval、DPG、GEdit | *(待读)* |
-
-*(深挖评估策略时补全)*
+| 人类偏好 | AA Arena 开源第 1（Elo 1,161）、阿里 AI Arena 第 4、对 FLUX.2 GSB（内部，222 样本） | *(待读)* |
+| 定量 Benchmark | CVTG-2K、LongText、OneIG、GenEval、DPG、GEdit | LongTextBench、自建 LLTB（长文本）、7Bench（布局）、自建 RealLayoutArena |
+| 评测时 PE 状态 | 大多未披露（仅展示图明确关闭） | *(待读)* |
+| 可信度备注 | 第三方 Arena + 文字榜单最可信；DPO 目标与榜单重合 | *(待读)* |
