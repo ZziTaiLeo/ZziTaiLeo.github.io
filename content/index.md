@@ -192,8 +192,8 @@ title: ZziTaiLeo 知识库
 
 <a class="kb-review internal" href="./review">
   <div>
-    <div class="kb-review-title">Z-Image · 12 道自测题</div>
-    <div class="kb-review-sub">下一轮：2026-12-09（第 1 轮）· 数据策略 6 题 · 模型架构 6 题</div>
+    <div class="kb-review-title">Z-Image · 20 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-09（第 1 轮）· 数据策略 11 题 · 模型架构 6 题 · 训练 3 题</div>
   </div>
   <span class="kb-pill-status">去复习 →</span>
 </a>
