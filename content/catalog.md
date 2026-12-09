@@ -15,6 +15,7 @@ title: 分类索引
 - [[image-editing/index|✂️ 图像编辑]] — [[image-foundation/2026-12-07-z-image|Z-Image-Edit]]
 - [[llm/index|🧠 大语言模型]] — *(待补充)*
 - [[multimodal/index|🌐 多模态与推理]] — *(待补充)*
+- [[diffusion-math/index|∂ 扩散数学]] — *(待补充：DDPM → DDIM → Score SDE → Flow Matching → Rectified Flow)*
 
 ## 按来源 / 机构
 

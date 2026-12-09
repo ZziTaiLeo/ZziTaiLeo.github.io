@@ -186,6 +186,13 @@ title: ZziTaiLeo 知识库
     </div>
     <span class="kb-cat-sub">VLM · 统一理解生成 · Agent</span>
   </a>
+  <a class="kb-cat internal" href="./diffusion-math/">
+    <div class="kb-cat-head">
+      <span class="kb-cat-title">∂ 扩散数学</span>
+      <span class="kb-badge">待补充</span>
+    </div>
+    <span class="kb-cat-sub">DDPM · DDIM · Flow Matching 手推</span>
+  </a>
 </div>
 
 ## 📌 待复习
