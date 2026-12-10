@@ -22,7 +22,7 @@ flowchart LR
 
 | 顺序 | 论文 | 核心推导 | 状态 |
 | :---: | :--- | :--- | :---: |
-| 1 | DDPM（Ho et al., 2020，[arXiv:2006.11239](https://arxiv.org/abs/2006.11239)） | 闭式加噪、后验、ELBO → $L_{simple}$ | ⏳ 待读 |
+| 1 | [[diffusion-math/ddpm\|DDPM]]（Ho et al., 2020，[arXiv:2006.11239](https://arxiv.org/abs/2006.11239)） | 闭式加噪、后验、ELBO → $L_{simple}$ | 🔄 手推中 |
 | 2 | DDIM（Song et al., 2020，[arXiv:2010.02502](https://arxiv.org/abs/2010.02502)） | 非马尔可夫前向、确定性采样、$\eta$ 退化关系 | ⏳ 待读 |
 | 3 | Score SDE（Song et al., 2020，[arXiv:2011.13456](https://arxiv.org/abs/2011.13456)）*选读* | VP / VE SDE、逆向 SDE、概率流 ODE | ⏳ 待读 |
 | 4 | Flow Matching（Lipman et al., 2022，[arXiv:2210.02747](https://arxiv.org/abs/2210.02747)） | 条件 FM 与边缘 FM 梯度等价 | ⏳ 待读 |
