@@ -161,14 +161,14 @@ title: ZziTaiLeo 知识库
   <a class="kb-cat internal" href="./image-generation/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">🎨 图像生成</span>
-      <span class="kb-badge">1 篇</span>
+      <span class="kb-badge">2 篇</span>
     </div>
     <span class="kb-cat-sub">DiT · 少步蒸馏 · 文字渲染</span>
   </a>
   <a class="kb-cat internal" href="./image-editing/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">✂️ 图像编辑</span>
-      <span class="kb-badge">1 篇</span>
+      <span class="kb-badge">2 篇</span>
     </div>
     <span class="kb-cat-sub">指令编辑 · 视角与 ID 保持</span>
   </a>
@@ -182,7 +182,7 @@ title: ZziTaiLeo 知识库
   <a class="kb-cat internal" href="./multimodal/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">🌐 多模态与推理</span>
-      <span class="kb-badge">待补充</span>
+      <span class="kb-badge">1 篇</span>
     </div>
     <span class="kb-cat-sub">VLM · 统一理解生成 · Agent</span>
   </a>
@@ -218,6 +218,19 @@ title: ZziTaiLeo 知识库
         <span class="kb-pill">8 NFE 蒸馏</span>
         <span class="kb-pill-date">📝 2026-12-07</span>
         <span class="kb-pill-status">已精读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-12-code-as-pixels">
+    <img class="kb-paper-thumb" src="./assets/code-as-pixels/fig3-pipeline.png" alt="Code as Pixels Pipeline" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Code as Pixels · 代码改像素</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2026-12</span>
+        <span class="kb-pill">USC</span>
+        <span class="kb-pill">Training-free</span>
+        <span class="kb-pill-date">📝 2026-12-12</span>
+        <span class="kb-pill-status">Stage 2 中</span>
       </div>
     </div>
   </a>

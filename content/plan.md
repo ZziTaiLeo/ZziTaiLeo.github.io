@@ -11,6 +11,7 @@ title: 学习计划
 
 | 论文 | 来源 | 开始日期 | 当前阶段 | 核心关注点 |
 | :--- | :--- | :---: | :--- | :--- |
+| [[image-generation/2026-12-12-code-as-pixels\|Code as Pixels]] | [arXiv:2612.17346](https://arxiv.org/abs/2612.17346) | 2026-12-12 | 🔄 Stage 2 交互 Q&A（✅ 宏观分工、人物编辑边界） | 代码改像素 + 掩码局部重渲染、Agent 闭环、Training-free |
 | [[image-foundation/2026-12-07-z-image\|Z-Image (6B 单流 DiT)]] | [arXiv:2511.22699](https://arxiv.org/abs/2511.22699) | 2026-12-07 | ✅ Stage 2 主体完成（数据、架构、训练成本与蒸馏、评估；可选追问留到复习） | 单流 DiT、314K GPUh 数据基建、D-DMD + DMDR |
 
 ## 待读队列

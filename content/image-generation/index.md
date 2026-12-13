@@ -31,4 +31,17 @@ title: 图像生成
       </div>
     </div>
   </a>
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-12-code-as-pixels">
+    <img class="kb-paper-thumb" src="../assets/code-as-pixels/fig3-pipeline.png" alt="Code as Pixels Pipeline" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Code as Pixels · 代码改像素</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2026-12</span>
+        <span class="kb-pill">USC</span>
+        <span class="kb-pill">Training-free</span>
+        <span class="kb-pill-date">📝 2026-12-12</span>
+        <span class="kb-pill-status">GenEval 2 ↑</span>
+      </div>
+    </div>
+  </a>
 </div>
