@@ -18,6 +18,9 @@ flowchart LR
   E --> F["Z-Image / SD3<br/>工业界训练目标"]
 ```
 
+> [!tip] 先看总览
+> 想先宏观掌握 DDIM → Rectified Flow → Flow Matching 这条线，从 [[diffusion-math/overview|主线总览]] 开始：一张表、每篇四件事、几篇怎么接上、自测题。Rectified Flow 与 Flow Matching 是 2022 年 9、10 月的同期独立工作，上图的先后只是阅读顺序。
+
 ## 📚 论文
 
 | 顺序 | 论文 | 核心推导 | 状态 |
