@@ -11,12 +11,12 @@ title: 学习计划
 
 | 论文 | 来源 | 开始日期 | 当前阶段 | 核心关注点 |
 | :--- | :--- | :---: | :--- | :--- |
-| [[image-generation/2026-12-12-code-as-pixels\|Code as Pixels]] | [arXiv:2612.17346](https://arxiv.org/abs/2612.17346) | 2026-12-12 | 🔄 Stage 2 交互 Q&A（✅ 宏观分工、人物编辑边界） | 代码改像素 + 掩码局部重渲染、Agent 闭环、Training-free |
+| [[image-generation/2026-12-12-code-as-pixels\|Code as Pixels]] | [arXiv:2612.17346](https://arxiv.org/abs/2612.17346) | 2026-12-12 | 🔄 Stage 2 交互 Q&A（✅ A0–A5：宏观分工、人物编辑边界、介入时机、效率与结果、依赖、训推一致性） | 代码改像素 + 掩码局部重渲染、Agent 闭环、Training-free |
+| [[image-foundation/2026-12-09-moss-image\|MOSS-Image (5B 单流 DiT)]] | [arXiv:2610.23374](https://arxiv.org/abs/2610.23374) | 2026-12-09 | 🔄 Stage 2 交互 Q&A（✅ 宏观总结、数据 M1–M5、标注 M6–M9、架构 M10） | 只标注不过滤、版式 JSON 与换行、Agentic Layout PE |
 | [[image-foundation/2026-12-07-z-image\|Z-Image (6B 单流 DiT)]] | [arXiv:2511.22699](https://arxiv.org/abs/2511.22699) | 2026-12-07 | ✅ Stage 2 主体完成（数据、架构、训练成本与蒸馏、评估；可选追问留到复习） | 单流 DiT、314K GPUh 数据基建、D-DMD + DMDR |
 
 ## 待读队列
 
-- [ ] **MOSS-Image**（OpenMOSS，[arXiv:2610.23374](https://arxiv.org/abs/2610.23374)）— 图像大模型横向对比：数据「只标注不过滤」、5B 单流 DiT、意图感知 Agentic PE
 - [ ] **复习 Z-Image**（读完 MOSS-Image 后，结合横向对比回顾）
 - [ ] **Boogu-Image-0.1**（[arXiv:2607.13125](https://arxiv.org/abs/2607.13125)）— 图像大模型横向对比：概念曝光阈值约 4,500 次、缺陷写进 caption、头部概念降采样
 - [ ] **[[diffusion-math/index|扩散数学]] 系列**（手写推导）：DDPM → DDIM → Score SDE（选读）→ Flow Matching → Rectified Flow

@@ -154,14 +154,14 @@ title: ZziTaiLeo 知识库
   <a class="kb-cat internal" href="./image-foundation/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">🧱 图像大模型</span>
-      <span class="kb-badge">1 篇</span>
+      <span class="kb-badge">2 篇</span>
     </div>
     <span class="kb-cat-sub">数据策略 · 模型架构 · 评估策略</span>
   </a>
   <a class="kb-cat internal" href="./image-generation/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">🎨 图像生成</span>
-      <span class="kb-badge">2 篇</span>
+      <span class="kb-badge">3 篇</span>
     </div>
     <span class="kb-cat-sub">DiT · 少步蒸馏 · 文字渲染</span>
   </a>
@@ -230,6 +230,19 @@ title: ZziTaiLeo 知识库
         <span class="kb-pill">USC</span>
         <span class="kb-pill">Training-free</span>
         <span class="kb-pill-date">📝 2026-12-12</span>
+        <span class="kb-pill-status">Stage 2 中</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-foundation/2026-12-09-moss-image">
+    <img class="kb-paper-thumb" src="./assets/moss-image/fig2-overview.png" alt="MOSS-Image Overview" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">MOSS-Image · 5B 单流 DiT + 版式 PE</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2026-10</span>
+        <span class="kb-pill">OpenMOSS</span>
+        <span class="kb-pill">只标注不过滤</span>
+        <span class="kb-pill-date">📝 2026-12-09</span>
         <span class="kb-pill-status">Stage 2 中</span>
       </div>
     </div>

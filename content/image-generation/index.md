@@ -44,4 +44,17 @@ title: 图像生成
       </div>
     </div>
   </a>
+  <a class="kb-paper-card internal" href="../image-foundation/2026-12-09-moss-image">
+    <img class="kb-paper-thumb" src="../assets/moss-image/fig2-overview.png" alt="MOSS-Image Overview" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">MOSS-Image · 5B 单流 DiT</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2026-10</span>
+        <span class="kb-pill">OpenMOSS</span>
+        <span class="kb-pill">LLTB 96.3</span>
+        <span class="kb-pill-date">📝 2026-12-09</span>
+        <span class="kb-pill-status">版式 JSON</span>
+      </div>
+    </div>
+  </a>
 </div>
