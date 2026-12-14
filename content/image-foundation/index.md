@@ -42,7 +42,7 @@ title: 图像大模型
 
 ### ① 数据策略
 
-| 维度 | [[image-foundation/2026-12-07-z-image\|Z-Image]] | MOSS-Image（[arXiv:2610.23374](https://arxiv.org/abs/2610.23374)，待读） |
+| 维度 | [[image-foundation/2026-12-07-z-image\|Z-Image]] | [[image-foundation/2026-12-09-moss-image\|MOSS-Image]]（[arXiv:2610.23374](https://arxiv.org/abs/2610.23374)，精读中） |
 | :--- | :--- | :--- |
 | 数据来源 | 内部大规模版权数据 | ReLAION / DataComp / OmniCorpus 等公开数据（约 5B → 3B 张） |
 | 去重 | pHash + k-NN 社区发现语义去重 | SSCD 去重 |

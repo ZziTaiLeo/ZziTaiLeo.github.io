@@ -6,3 +6,4 @@ title: 概念卡片
 
 - [[concepts/Single-Stream DiT|Single-Stream DiT]] — 单流早融合多模态扩散 Transformer
 - [[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR]] — 解耦分布匹配少步蒸馏与 RL 融合
+- [[concepts/RoPE|RoPE 系列]] — 旋转位置编码：从 1D 到图像多轴（3D/4D）、partial RoPE、分辨率外推
