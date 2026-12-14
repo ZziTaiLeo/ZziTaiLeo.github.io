@@ -64,8 +64,9 @@ flowchart LR
 
 ### 原文管线图（Figure 3：生成与编辑共用一个像素—代码闭环）
 
-![Code as Pixels Pipeline](../assets/code-as-pixels/fig3-pipeline.png)
+<a class="kb-fig" href="../assets/code-as-pixels/fig3-pipeline.png" target="_blank" rel="noopener" data-router-ignore><img src="../assets/code-as-pixels/fig3-pipeline.png" alt="Code as Pixels Pipeline" /></a>
 
+*🔍 点击图片在新标签页查看原图*
 *图源：论文 Figure 3（CC BY 4.0）。例子是「蝌蚪长大后」：模型中途预览出一只还带尾巴的青蛙，agent 写代码用多边形掩码圈出尾巴并用 `cv2.inpaint` 抹掉，再让冻结模型在掩码内接着去噪。纵轴是噪声水平 $\sigma$，$\sigma=1$ 为纯噪声。*
 
 ---
@@ -91,8 +92,9 @@ flowchart LR
    $\lambda=0$ 就是 SDEdit，$\lambda=1$ 就是共享噪声的 FlowEdit。掩码内按 $\beta$ 混合加噪后的源图和代码草稿，掩码外每一步都重置回加噪后的源图（Eq. 3–4）；最后用羽化掩码和输入合成，没改的像素完全一致。
 4. **闭环控制（§3.3）**：agent 逐图决定 prompt、$(\sigma_k,\lambda,\beta)$、引导强度、作用范围（掩码或整图）和渲染方式（扩散去噪或直接输出代码结果）。最多 3 轮，每轮四选一：提前停、调超参、改程序、渲染后再用代码修。
 
-![Unified Editing Velocity](../assets/code-as-pixels/fig4-unified-velocity.png)
+<a class="kb-fig" href="../assets/code-as-pixels/fig4-unified-velocity.png" target="_blank" rel="noopener" data-router-ignore><img src="../assets/code-as-pixels/fig4-unified-velocity.png" alt="Unified Editing Velocity" /></a>
 
+*🔍 点击图片在新标签页查看原图*
 *图源：论文 Figure 4（CC BY 4.0）。$\lambda$ 越大越保细节：换背景用 0.02，变季节用 1.00。*
 
 ---
@@ -117,8 +119,9 @@ flowchart LR
 
   把编码 agent 换成 Claude Fable 5.2，GEditBench v2 为 1117.1 vs 1119.9，基本不变：瓶颈不在写代码的能力（Table K）。
 
-![Code Only vs CaP](../assets/code-as-pixels/fig9-code-only-vs-cap.png)
+<a class="kb-fig" href="../assets/code-as-pixels/fig9-code-only-vs-cap.png" target="_blank" rel="noopener" data-router-ignore><img src="../assets/code-as-pixels/fig9-code-only-vs-cap.png" alt="Code Only vs CaP" /></a>
 
+*🔍 点击图片在新标签页查看原图*
 *图源：论文 Figure 9（CC BY 4.0）。只用代码时替换出来的人物像贴纸；加上局部去噪后光影自然，其他人和背景不变。*
 
 ---

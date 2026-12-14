@@ -88,7 +88,7 @@ description: >-
 2. **生成论文笔记 + 嵌入 Overview Pipeline**
    - 先检查 `content/` 各分类目录下是否已有同 `arxiv` ID 的笔记；若已存在则执行**增量更新**（保留已有心得，补充 Q&A 与更新 `status`），避免覆盖。
    - 按 [paper-note-template.md](./resources/paper-note-template.md) 创建或更新 `content/<category>/<YYYY-MM-DD>-<slug>.md`（侧栏 `title` 保持简短单行，如 `Z-Image (6B 单流 DiT)`）。
-   - 必须包含：**端到端 Mermaid Overview Pipeline 流程图** + 使用 `scripts/crop_figure.py` 裁剪保存至 `content/assets/<slug>/` 的原文核心架构/管线图（相对路径 `../assets/<slug>/...`）、Overview 精华、Stage 2 精选交互 Q&A（使用 `> [!question]` / `> [!tip]` Callout）、双向链接 `[[concepts/<概念名>]]`。
+   - 必须包含：**端到端 Mermaid Overview Pipeline 流程图** + 使用 `scripts/crop_figure.py` 裁剪保存至 `content/assets/<slug>/` 的原文核心架构/管线图（相对路径 `../assets/<slug>/...`）、Overview 精华（**原文配图一律写成可点击看原图的形式**：`<a class="kb-fig" href="../assets/<slug>/x.png" target="_blank" rel="noopener" data-router-ignore><img src="../assets/<slug>/x.png" alt="..." /></a>`，下一行加 `*🔍 点击图片在新标签页查看原图*`；Mermaid 图由 Quartz 自带放大按钮）、Stage 2 精选交互 Q&A（使用 `> [!question]` / `> [!tip]` Callout）、双向链接 `[[concepts/<概念名>]]`。
 
 3. **增量编译核心概念页 & 领域综述（LLM Wiki 模式）**
    - 从本篇论文提炼 1–3 个跨论文复用的核心概念，在 `content/concepts/<概念名>.md` 创建或补充，并反向链接 `[[papers/<filename>|论文简称]]`。

@@ -29,6 +29,12 @@ updated: 2026-12-14
 - **学习状态**：🟡 Stage 2 进行中（数据策略优先）
 - **横向对比**：[[image-foundation/index|🧱 图像大模型 · 三维对比表]] · 阅读基底 [[image-foundation/2026-12-07-z-image|Z-Image]]
 
+### 原文总览图（Figure 2：Agentic Prompt Enhancer + 5B 单流 DiT）
+
+<a class="kb-fig" href="../assets/moss-image/fig2-overview.png" target="_blank" rel="noopener" data-router-ignore><img src="../assets/moss-image/fig2-overview.png" alt="MOSS-Image Overview" /></a>
+
+*🔍 点击图片在新标签页查看原图。图源：论文 Figure 2。左：意图感知的提示词增强器（任务路由 → 参考检索 → 构造提示词，可选输出版式 JSON）；中：单流 DiT；右：联合自注意力（4D RoPE + QK-Norm）与门控 FFN（SiTU-GLU）。*
+
 ## 1. 宏观总结（主人作答 + 补正）
 
 > [!question] 这篇论文解决什么、怎么做、结论是什么？
