@@ -27,6 +27,6 @@ title: 分类索引
 
 - **Diffusion Transformer**：[[concepts/Single-Stream DiT|Single-Stream DiT]]
 - **少步蒸馏 & RLHF**：[[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR]]
-- **数据策略（过滤 vs 覆盖分布）**：[[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-foundation/2026-12-09-moss-image|MOSS-Image（精读中）]]
+- **数据策略（过滤 vs 覆盖分布）**：[[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-foundation/2026-12-09-moss-image|MOSS-Image (5B 单流 DiT)]]
 - **双语文字渲染**：[[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]（推理时用代码补）
 - **Training-free 编辑 / Agent 闭环**：[[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]
