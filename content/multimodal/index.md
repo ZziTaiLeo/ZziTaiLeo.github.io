@@ -31,4 +31,17 @@ title: 多模态与推理
       </div>
     </div>
   </a>
+  <a class="kb-paper-card internal" href="../multimodal/2026-12-17-siglip2">
+    <img class="kb-paper-thumb" src="../assets/siglip2/fig1-recipe.png" alt="SigLIP 2 Training Recipe" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">SigLIP 2 · 多语言视觉编码器</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-02</span>
+        <span class="kb-pill">Google DeepMind</span>
+        <span class="kb-pill">LocCa + 自蒸馏</span>
+        <span class="kb-pill-date">📝 2026-12-17</span>
+        <span class="kb-pill-status">已精读</span>
+      </div>
+    </div>
+  </a>
 </div>

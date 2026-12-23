@@ -205,9 +205,67 @@ title: ZziTaiLeo 知识库
   <span class="kb-pill-status">去复习 →</span>
 </a>
 
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">SigLIP 2 · 6 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-21（第 1 轮）· 数据策略 2 题 · 模型架构 3 题 · 训练 1 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">LoRA · 3 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-22（第 1 轮）· 模型架构 3 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">Physics of LMs 3.1 · 6 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-24（第 1 轮）· 数据策略 6 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">Physics of LMs 3.3 · 6 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-24（第 1 轮）· 数据策略 4 题 · 模型架构 2 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
 ## 论文画廊
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="./llm/2026-12-23-physics-of-lms-3-3">
+    <img class="kb-paper-thumb" src="./assets/physics-lms-3-3/fig8-junk-data.png" alt="Physics of LMs 3.3 垃圾数据与来源标记" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Physics of LMs 3.3 · 知识容量定律</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-04</span>
+        <span class="kb-pill">Meta FAIR</span>
+        <span class="kb-pill">约 2 bit/参数</span>
+        <span class="kb-pill-date">📝 2026-12-23</span>
+        <span class="kb-pill-status">已整理</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./llm/2026-12-21-physics-of-lms-3-1">
+    <img class="kb-paper-thumb" src="./assets/physics-lms-3-1/fig4-p-probing.png" alt="Physics of LMs 3.1 P-probing" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Physics of LMs 3.1 · 知识存储与提取</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2023-09</span>
+        <span class="kb-pill">Meta FAIR</span>
+        <span class="kb-pill">知识挂在人名上</span>
+        <span class="kb-pill-date">📝 2026-12-21</span>
+        <span class="kb-pill-status">已整理</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="./image-foundation/2026-12-07-z-image">
     <img class="kb-paper-thumb" src="./assets/z-image/fig10-s3dit-architecture.png" alt="Z-Image S3-DiT Architecture" />
     <div class="kb-paper-body">
@@ -247,11 +305,37 @@ title: ZziTaiLeo 知识库
       </div>
     </div>
   </a>
+  <a class="kb-paper-card internal" href="./multimodal/2026-12-17-siglip2">
+    <img class="kb-paper-thumb" src="./assets/siglip2/fig1-recipe.png" alt="SigLIP 2 Training Recipe" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">SigLIP 2 · 多语言视觉编码器</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-02</span>
+        <span class="kb-pill">Google DeepMind</span>
+        <span class="kb-pill">LocCa + 自蒸馏</span>
+        <span class="kb-pill-date">📝 2026-12-17</span>
+        <span class="kb-pill-status">已精读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./llm/2026-12-21-lora">
+    <img class="kb-paper-thumb" src="./assets/lora/fig1-reparam.png" alt="LoRA Reparametrization" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">LoRA · 低秩适配</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2021-06</span>
+        <span class="kb-pill">Microsoft</span>
+        <span class="kb-pill">ΔW = BA</span>
+        <span class="kb-pill-date">📝 2026-12-21</span>
+        <span class="kb-pill-status">已整理</span>
+      </div>
+    </div>
+  </a>
 </div>
 
 ## 核心概念
 
-[[concepts/Single-Stream DiT|Single-Stream DiT]] · [[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR]]
+[[concepts/Single-Stream DiT|Single-Stream DiT]] · [[concepts/Decoupled DMD & DMDR|Decoupled DMD & DMDR]] · [[concepts/JEPA|JEPA]]
 
 ---
 
