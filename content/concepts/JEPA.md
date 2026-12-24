@@ -68,4 +68,4 @@ flowchart TD
 
 ## 相关论文
 
-- [REPA (arXiv:2410.06940)](https://arxiv.org/abs/2410.06940) — 「外部老师带生成」：用 DINOv2 特征正则 DiT 前几层；正文引用 LeCun 2022 与 I-JEPA 论证「重建学不好表征」。
+- [[image-generation/2026-12-16-repa|REPA (arXiv:2410.06940)]] — 「外部老师带生成」：用 DINOv2 特征正则 DiT 前几层；正文引用 LeCun 2022 与 I-JEPA 论证「重建学不好表征」。

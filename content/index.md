@@ -237,9 +237,103 @@ title: ZziTaiLeo 知识库
   <span class="kb-pill-status">去复习 →</span>
 </a>
 
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">REPA · 4 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-24（第 1 轮）· 训练 4 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
+<a class="kb-review internal" href="./review">
+  <div>
+    <div class="kb-review-title">No "Zero-Shot" · 5 道自测题</div>
+    <div class="kb-review-sub">下一轮：2026-12-25（第 1 轮）· 数据策略 4 题 · 实验思维 1 题</div>
+  </div>
+  <span class="kb-pill-status">去复习 →</span>
+</a>
+
 ## 论文画廊
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-24-phyworld">
+    <img class="kb-paper-thumb" src="./assets/phyworld/fig8-color-over-shape.png" alt="颜色、大小、速度都优先于形状" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">How Far is Video Generation · 视频模型懂物理吗</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-11</span>
+        <span class="kb-pill">字节 · 清华 · Technion</span>
+        <span class="kb-pill">组合覆盖</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-24-analytic-creativity">
+    <img class="kb-paper-thumb" src="./assets/analytic-creativity/fig5-theory-vs-model.png" alt="公式预测与模型输出对比" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Analytic Theory of Creativity · 局部拼图</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-12</span>
+        <span class="kb-pill">Stanford</span>
+        <span class="kb-pill">扩散理论</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-24-compositional-abilities">
+    <img class="kb-paper-thumb" src="./assets/compositional-abilities/fig5-order.png" alt="概念图与组合能力出现的先后" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Compositional Abilities · 概念组合</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2023-10</span>
+        <span class="kb-pill">Harvard · NTT · Michigan</span>
+        <span class="kb-pill">概念绑定</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-24-diffusion-dont-memorize">
+    <img class="kb-paper-thumb" src="./assets/diffusion-dont-memorize/fig2-memorization.png" alt="不同数据量下的 FID 与背图比例" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Why Diffusion Models Don't Memorize · 何时背图</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-05</span>
+        <span class="kb-pill">ENS Paris · Bocconi</span>
+        <span class="kb-pill">泛化与记忆</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./multimodal/2026-12-23-no-zero-shot">
+    <img class="kb-paper-thumb" src="./assets/no-zero-shot/fig2-clip-loglinear.png" alt="概念频率与 CLIP 零样本效果" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">No "Zero-Shot" · 概念频率决定效果</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-04</span>
+        <span class="kb-pill">Tübingen · Cambridge · Oxford</span>
+        <span class="kb-pill">长尾概念</span>
+        <span class="kb-pill-date">📝 2026-12-23</span>
+        <span class="kb-pill-status">已精读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="./image-generation/2026-12-16-repa">
+    <img class="kb-paper-thumb" src="./assets/repa/fig1-overview.png" alt="REPA 框架与收敛曲线" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">REPA · 表征对齐加速 DiT</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-10</span>
+        <span class="kb-pill">KAIST · NYU</span>
+        <span class="kb-pill">对齐 DINOv2</span>
+        <span class="kb-pill-date">📝 2026-12-16</span>
+        <span class="kb-pill-status">已整理</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="./llm/2026-12-23-physics-of-lms-3-3">
     <img class="kb-paper-thumb" src="./assets/physics-lms-3-3/fig8-junk-data.png" alt="Physics of LMs 3.3 垃圾数据与来源标记" />
     <div class="kb-paper-body">

@@ -42,9 +42,11 @@ title: 学习计划
 
 **A′. 图像侧对照：概念学习与记忆**（2026-12-23 加入）→ 读完 Physics of LMs 3.1 / 3.3 后接着读，按顺序
 
-- [ ] **No "Zero-Shot" Without Exponential Data**（[arXiv:2404.04125](https://arxiv.org/abs/2404.04125)）· NeurIPS 2024 · Bethge 组（Tübingen）/ Cambridge / Oxford · 引用约 150 · ⭐94 — 概念频率要指数增长、效果才线性提升，测了 24 个文生图模型；对照「概念约 5000 次」和 3.3 的曝光次数 — 👉 **下一篇**
-- [ ] **Compositional Abilities Emerge Multiplicatively**（[arXiv:2310.09336](https://arxiv.org/abs/2310.09336)）· NeurIPS 2023 · Hidenori Tanaka 组 — Physics of LMs 风格的扩散版：合成概念图控制变量，组合能力 = 子概念能力的乘积
-- [ ] **Why Diffusion Models Don't Memorize**（[arXiv:2505.17638](https://arxiv.org/abs/2505.17638)）· NeurIPS 2025 Oral · Mézard / Biroli（ENS Paris、Bocconi）· 引用约 150 — 先学会生成、后开始背图，背图时间随数据量线性推后（偏理论）
+- [x] **[[multimodal/2026-12-23-no-zero-shot|No "Zero-Shot" Without Exponential Data]]**（[arXiv:2404.04125](https://arxiv.org/abs/2404.04125)）· NeurIPS 2024 · Bethge 组（Tübingen）/ Cambridge / Oxford · 引用约 150 · ⭐94 — 概念频率要指数增长、效果才线性提升，测了 24 个文生图模型；对照「概念约 5000 次」和 3.3 的曝光次数 — ✅ 2026-12-24 完成
+- [x] **[[image-generation/2026-12-24-diffusion-dont-memorize|Why Diffusion Models Don't Memorize]]**（[arXiv:2505.17638](https://arxiv.org/abs/2505.17638)）· NeurIPS 2025 Oral · Mézard / Biroli（ENS Paris、Bocconi）· 引用约 150 — 先学会生成、后开始背图，背图时间随数据量线性推后（偏理论） — 🔖 2026-12-24 粗读（未完全掌握，供引用）
+- [x] **[[image-generation/2026-12-24-analytic-creativity|Analytic Theory of Creativity]]**（[arXiv:2412.20292](https://arxiv.org/abs/2412.20292)）· ICML 2025 Oral · Stanford（Kamb / Ganguli）· 引用约 150 — 扩散模型的「创造力」来自局部图块的重新拼接 — 🔖 2026-12-24 粗读（未完全掌握，供引用）
+- [x] **[[image-generation/2026-12-24-compositional-abilities|Compositional Abilities Emerge Multiplicatively]]**（[arXiv:2310.09336](https://arxiv.org/abs/2310.09336)）· NeurIPS 2023 · Hidenori Tanaka 组 — Physics of LMs 风格的扩散版：合成概念图控制变量，组合能力 = 子概念能力的乘积 — 🔖 2026-12-24 粗读（未完全掌握，供引用）
+- [x] **[[image-generation/2026-12-24-phyworld|How Far is Video Generation from World Model]]**（[arXiv:2411.02385](https://arxiv.org/abs/2411.02385)）· ICML 2025 · 字节 / 清华 / Technion · 引用约 320 · ⭐181 — 视频模型靠找相似样本，不靠物理规律；组合种类越多，没见过的组合越好 — 🔖 2026-12-24 粗读（未完全掌握，供引用）
 
 **B. RL 后训练** → 归入 `llm/`，知识点「RL 后训练」；Flow-GRPO 归入 `image-generation/`
 
@@ -72,11 +74,24 @@ title: 学习计划
 | [[llm/2026-12-21-lora\|LoRA]] | 2026-12-21 | 12-22 ☐ | 12-24 ☐ | 12-28 ☐ | 01-11 ☐ |
 | [[llm/2026-12-21-physics-of-lms-3-1\|Physics of LMs 3.1]] | 2026-12-23 | 12-24 ☐ | 12-26 ☐ | 12-30 ☐ | 01-13 ☐ |
 | [[llm/2026-12-23-physics-of-lms-3-3\|Physics of LMs 3.3]] | 2026-12-23 | 12-24 ☐ | 12-26 ☐ | 12-30 ☐ | 01-13 ☐ |
+| [[image-generation/2026-12-16-repa\|REPA]] | 2026-12-23 | 12-24 ☐ | 12-26 ☐ | 12-30 ☐ | 01-13 ☐ |
+| [[multimodal/2026-12-23-no-zero-shot\|No "Zero-Shot"]] | 2026-12-24 | 12-25 ☐ | 12-27 ☐ | 12-31 ☐ | 01-14 ☐ |
+
+## 粗读（供引用，未完全掌握）
+
+> 不进间隔复习。需要时从引用卡 [[concepts/概念组合与绑定|概念组合与绑定]] 查，或转成深度模式重读。
+
+- [[image-generation/2026-12-24-phyworld|How Far is Video Generation]]
+- [[image-generation/2026-12-24-analytic-creativity|Analytic Theory of Creativity]]
+- [[image-generation/2026-12-24-compositional-abilities|Compositional Abilities]]
+- [[image-generation/2026-12-24-diffusion-dont-memorize|Why Diffusion Models Don't Memorize]]
 
 ## 已完成
 
 | 论文 | 完成日期 | 一句话收获 | 复习状态 |
 | :--- | :---: | :--- | :---: |
+| [[multimodal/2026-12-23-no-zero-shot\|No "Zero-Shot"]] | 2026-12-24 | CLIP 的效果和概念频率的对数近似线性；长尾要定向补且形态各异，文生图证据弱；学到「逐个排除别的解释」的实验方法 | 待第 1 轮（12-25） |
+| [[image-generation/2026-12-16-repa\|REPA]] | 2026-12-23 | 让 DiT 前 8 层对齐 DINOv2 的特征，一个损失项就大幅加快收敛；老师看特征质量不看大小，文生图证据还不足 | 待第 1 轮（12-24） |
 | [[llm/2026-12-23-physics-of-lms-3-3\|Physics of LMs 3.3]] | 2026-12-23 | 每条知识约 1000 次曝光时约 2 bit/参数；随机垃圾拖慢有用知识的学习，来源标记能救回大半 | 待第 1 轮（12-24） |
 | [[llm/2026-12-21-physics-of-lms-3-1\|Physics of LMs 3.1]] | 2026-12-23 | 背得出 ≠ 取得出：知识要在预训练里以多种写法（换措辞 + 换顺序）出现，才会挂到人名上、能被问出来；要的是多样性不是次数 | 待第 1 轮（12-24） |
 | [[multimodal/2026-12-17-siglip2\|SigLIP 2]] | 2026-12-20 | sigmoid 损失不变，叠加 LocCa / 自蒸馏 / 遮挡预测，「贵的放后面」；ACID 用挑数据代替显式蒸馏 | 待第 1 轮（12-21） |

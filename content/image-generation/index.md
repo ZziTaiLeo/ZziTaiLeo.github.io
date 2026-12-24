@@ -18,6 +18,71 @@ title: 图像生成
 </style>
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-24-phyworld">
+    <img class="kb-paper-thumb" src="../assets/phyworld/fig8-color-over-shape.png" alt="颜色、大小、速度都优先于形状" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">How Far is Video Generation · 视频模型懂物理吗</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-11</span>
+        <span class="kb-pill">字节 · 清华 · Technion</span>
+        <span class="kb-pill">组合覆盖</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-24-analytic-creativity">
+    <img class="kb-paper-thumb" src="../assets/analytic-creativity/fig5-theory-vs-model.png" alt="公式预测与模型输出对比" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Analytic Theory of Creativity · 局部拼图</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-12</span>
+        <span class="kb-pill">Stanford</span>
+        <span class="kb-pill">扩散理论</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-24-compositional-abilities">
+    <img class="kb-paper-thumb" src="../assets/compositional-abilities/fig5-order.png" alt="概念图与组合能力出现的先后" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Compositional Abilities · 概念组合</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2023-10</span>
+        <span class="kb-pill">Harvard · NTT · Michigan</span>
+        <span class="kb-pill">概念绑定</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-24-diffusion-dont-memorize">
+    <img class="kb-paper-thumb" src="../assets/diffusion-dont-memorize/fig2-memorization.png" alt="不同数据量下的 FID 与背图比例" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Why Diffusion Models Don't Memorize · 何时背图</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-05</span>
+        <span class="kb-pill">ENS Paris · Bocconi</span>
+        <span class="kb-pill">泛化与记忆</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">粗读</span>
+      </div>
+    </div>
+  </a>
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-16-repa">
+    <img class="kb-paper-thumb" src="../assets/repa/fig1-overview.png" alt="REPA 框架与收敛曲线" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">REPA · 表征对齐加速 DiT</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-10</span>
+        <span class="kb-pill">KAIST · NYU</span>
+        <span class="kb-pill">对齐 DINOv2</span>
+        <span class="kb-pill-date">📝 2026-12-16</span>
+        <span class="kb-pill-status">已整理</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="../image-foundation/2026-12-07-z-image">
     <img class="kb-paper-thumb" src="../assets/z-image/fig10-s3dit-architecture.png" alt="Z-Image S3-DiT Architecture" />
     <div class="kb-paper-body">

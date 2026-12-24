@@ -44,4 +44,17 @@ title: 多模态与推理
       </div>
     </div>
   </a>
+  <a class="kb-paper-card internal" href="../multimodal/2026-12-23-no-zero-shot">
+    <img class="kb-paper-thumb" src="../assets/no-zero-shot/fig2-clip-loglinear.png" alt="概念频率与 CLIP 零样本效果" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">No "Zero-Shot" · 概念频率决定效果</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2024-04</span>
+        <span class="kb-pill">Tübingen · Cambridge · Oxford</span>
+        <span class="kb-pill">长尾概念</span>
+        <span class="kb-pill-date">📝 2026-12-23</span>
+        <span class="kb-pill-status">已精读</span>
+      </div>
+    </div>
+  </a>
 </div>
