@@ -18,6 +18,19 @@ title: 大语言模型
 </style>
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="../llm/2026-12-25-rlhf-book">
+    <img class="kb-paper-thumb" src="../assets/rlhf-book/fig25-grpo.png" alt="GRPO 架构" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">RLHF Book · 从零学 RL 后训练</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-04</span>
+        <span class="kb-pill">Nathan Lambert</span>
+        <span class="kb-pill">GRPO</span>
+        <span class="kb-pill-date">📝 2026-12-25</span>
+        <span class="kb-pill-status">进行中</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="../llm/2026-12-23-physics-of-lms-3-3">
     <img class="kb-paper-thumb" src="../assets/physics-lms-3-3/fig8-junk-data.png" alt="Physics of LMs 3.3 垃圾数据与来源标记" />
     <div class="kb-paper-body">

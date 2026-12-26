@@ -11,6 +11,8 @@ title: 学习计划
 
 | 论文 | 来源 | 开始日期 | 当前阶段 | 核心关注点 |
 | :--- | :--- | :---: | :--- | :--- |
+| [[llm/2026-12-25-rlhf-book\|RLHF Book]] | [arXiv:2504.12501](https://arxiv.org/abs/2504.12501) | 2026-12-25 | 🔄 第 1、3 章已完成，第 6 章在读 GRPO 和配套代码 | SFT 与 RL 的信号、优势、限幅、KL |
+| [[image-generation/2026-12-24-flow-grpo\|Flow-GRPO]] | [arXiv:2505.05470](https://arxiv.org/abs/2505.05470) | 2026-12-24 | ⏸ 宏观概览已整理，等读完 RLHF Book 第 6 章再精读 | ODE→SDE、奖励作弊、KL |
 | [[llm/2026-12-21-lora\|LoRA]] | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) | 2026-12-21 | ✅ 宏观 + 代码已整理（Q1–Q4） | 低秩改动量、初始化 / 缩放 / 合并、FLUX LoRA 挂层 |
 | [[image-foundation/2026-12-14-qwen-image-2-1\|Qwen-Image-2.1 (7B 因果单流 DiT)]] | [arXiv:2612.18943](https://arxiv.org/abs/2612.18943) | 2026-12-14 | ✅ 导读完成（价值有限，带走 3 个要点，不深挖） | 稀缺透明数据靠潜空间对齐搭便车、专家 RL + on-policy 蒸馏 |
 | [[multimodal/2026-12-14-qwen-svg\|Qwen-SVG]] | [arXiv:2612.15631](https://arxiv.org/abs/2612.15631) | 2026-12-14 | ⏹ 只做 Stage 1（宏观总结 + 问题清单），不再深入 | 代码即表示 |
@@ -50,13 +52,14 @@ title: 学习计划
 
 **B. RL 后训练** → 归入 `llm/`，知识点「RL 后训练」；Flow-GRPO 归入 `image-generation/`
 
+- [ ] **[[llm/2026-12-25-rlhf-book|RLHF Book]]**（[arXiv:2504.12501](https://arxiv.org/abs/2504.12501)）· Nathan Lambert · ⭐2.6k — 先打基础：第 1、3 章 ✅ → 第 6 章（GRPO）→ 第 5 章（奖励模型）→ 第 14 章（过度优化）
 - [ ] **InstructGPT**（[arXiv:2203.02155](https://arxiv.org/abs/2203.02155)）· OpenAI · 引用约 33.6k — RLHF 起点
 - [ ] **DPO**（[arXiv:2305.18290](https://arxiv.org/abs/2305.18290)）· Stanford · 引用约 12.3k · ⭐2.9k — 不训奖励模型的偏好对齐
 - [ ] **DeepSeekMath（GRPO）**（[arXiv:2402.03300](https://arxiv.org/abs/2402.03300)）· DeepSeek · 引用约 12.4k · ⭐3.5k
 - [ ] **DeepSeek-R1**（[arXiv:2501.12948](https://arxiv.org/abs/2501.12948)）· DeepSeek · 引用约 6.9k · ⭐92k — 纯 RL 激发推理
 - [ ] **DAPO**（[arXiv:2503.14476](https://arxiv.org/abs/2503.14476)）· 字节 Seed / 清华 AIR · 引用约 4.5k · ⭐2.0k — 大规模 RL 工程改进
 - [ ] **Does RL Really Incentivize Reasoning…?**（[arXiv:2504.13837](https://arxiv.org/abs/2504.13837)）· 清华 LeapLab 等 · 引用约 1.4k · ⭐360 — RL 是教新能力还是挑出底座已有的
-- [ ] **Flow-GRPO**（[arXiv:2505.05470](https://arxiv.org/abs/2505.05470)）· 港中文 MMLab / 快手等 · 引用约 910 · ⭐2.6k — GRPO 搬到图像 flow 模型，接回主线
+- [ ] **[[image-generation/2026-12-24-flow-grpo|Flow-GRPO]]**（[arXiv:2505.05470](https://arxiv.org/abs/2505.05470)）· 港中文 MMLab / 快手等 · 引用约 910 · ⭐2.6k — GRPO 搬到图像 flow 模型，接回主线
 
 **C. 视频与世界模型** → 读到时新建 `world-model/` 类别
 

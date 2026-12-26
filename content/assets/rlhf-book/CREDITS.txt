@@ -1,0 +1,12 @@
+RLHF Book PDF 存档（个人学习资源，非商业用途）
+
+rlhf-book-ori-en.pdf
+  Reinforcement Learning from Human Feedback, Nathan Lambert（2026-12-08 构建版）
+  https://rlhfbook.com
+
+rlhf-book-zh.pdf
+  中文版，译者：晏一夫（2026-09，非官方翻译）
+  https://github.com/around133/rlhf-book-zh
+
+许可：CC BY-NC-SA 4.0  https://creativecommons.org/licenses/by-nc-sa/4.0/
+感谢原作者与译者公开分享。著作权归原作者 Nathan Lambert 所有。

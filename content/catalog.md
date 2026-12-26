@@ -8,7 +8,9 @@ title: 分类索引
 | :---: | :--- | :--- | :--- | :---: |
 | 2026-12 | [[image-generation/2026-12-12-code-as-pixels\|Code as Pixels]] | 图像生成 / 编辑 / 多模态 Agent | USC 等 · arXiv | 2026-12-12 |
 | 2025-11 | [[image-foundation/2026-12-07-z-image\|Z-Image (6B 单流 DiT)]] | 图像大模型 / 生成 / 编辑 | Alibaba · arXiv | 2026-12-07 |
+| 2025-05 | [[image-generation/2026-12-24-flow-grpo\|Flow-GRPO（进行中）]] | 图像生成 / RL 后训练 | CUHK · Tsinghua · Kuaishou · NeurIPS 2025 | 2026-12-24 |
 | 2025-05 | [[image-generation/2026-12-24-diffusion-dont-memorize\|Why Diffusion Models Don't Memorize（粗读）]] | 图像生成 / 泛化与记忆 | ENS Paris · Bocconi · NeurIPS 2025 | 2026-12-24 |
+| 2025-04 | [[llm/2026-12-25-rlhf-book\|RLHF Book（进行中）]] | 大语言模型 / RL 后训练 | Nathan Lambert · arXiv | 2026-12-25 |
 | 2025-02 | [[multimodal/2026-12-17-siglip2\|SigLIP 2]] | 多模态 / 视觉编码器 | Google DeepMind · arXiv | 2026-12-17 |
 | 2024-12 | [[image-generation/2026-12-24-analytic-creativity\|Analytic Theory of Creativity（粗读）]] | 图像生成 / 扩散理论 | Stanford · ICML 2025 | 2026-12-24 |
 | 2024-11 | [[image-generation/2026-12-24-phyworld\|How Far is Video Generation（粗读）]] | 图像生成 / 视频 / 组合泛化 | ByteDance · Tsinghua · Technion · ICML 2025 | 2026-12-24 |
@@ -22,9 +24,9 @@ title: 分类索引
 ## 按类别
 
 - [[image-foundation/index|🧱 图像大模型]] — [[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]]
-- [[image-generation/index|🎨 图像生成]] — [[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]] · [[image-generation/2026-12-16-repa|REPA]] · [[image-generation/2026-12-24-phyworld|How Far is Video Generation]] · [[image-generation/2026-12-24-analytic-creativity|Analytic Theory of Creativity]] · [[image-generation/2026-12-24-compositional-abilities|Compositional Abilities]] · [[image-generation/2026-12-24-diffusion-dont-memorize|Why Diffusion Models Don't Memorize]]
+- [[image-generation/index|🎨 图像生成]] — [[image-generation/2026-12-24-flow-grpo|Flow-GRPO]] · [[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]] · [[image-generation/2026-12-16-repa|REPA]] · [[image-generation/2026-12-24-phyworld|How Far is Video Generation]] · [[image-generation/2026-12-24-analytic-creativity|Analytic Theory of Creativity]] · [[image-generation/2026-12-24-compositional-abilities|Compositional Abilities]] · [[image-generation/2026-12-24-diffusion-dont-memorize|Why Diffusion Models Don't Memorize]]
 - [[image-editing/index|✂️ 图像编辑]] — [[image-foundation/2026-12-07-z-image|Z-Image-Edit]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]
-- [[llm/index|🧠 大语言模型]] — [[llm/2026-12-21-lora|LoRA]] · [[llm/2026-12-21-physics-of-lms-3-1|Physics of LMs 3.1]] · [[llm/2026-12-23-physics-of-lms-3-3|Physics of LMs 3.3]]
+- [[llm/index|🧠 大语言模型]] — [[llm/2026-12-25-rlhf-book|RLHF Book]] · [[llm/2026-12-21-lora|LoRA]] · [[llm/2026-12-21-physics-of-lms-3-1|Physics of LMs 3.1]] · [[llm/2026-12-23-physics-of-lms-3-3|Physics of LMs 3.3]]
 - [[multimodal/index|🌐 多模态与推理]] — [[image-generation/2026-12-12-code-as-pixels|Code as Pixels（VLM 编码 Agent）]] · [[multimodal/2026-12-17-siglip2|SigLIP 2]] · [[multimodal/2026-12-23-no-zero-shot|No "Zero-Shot"]]
 - [[diffusion-math/index|∂ 扩散数学]] — *(待补充：DDPM → DDIM → Score SDE → Flow Matching → Rectified Flow)*
 
@@ -48,4 +50,5 @@ title: 分类索引
 - **双语文字渲染**：[[image-foundation/2026-12-07-z-image|Z-Image (6B 单流 DiT)]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]（推理时用代码补）
 - **Training-free 编辑 / Agent 闭环**：[[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]
 - **知识存储 / 合成数据 / 探针**：[[llm/2026-12-21-physics-of-lms-3-1|Physics of LMs 3.1]] · [[llm/2026-12-23-physics-of-lms-3-3|Physics of LMs 3.3]]
+- **RL 后训练 / GRPO**：[[llm/2026-12-25-rlhf-book|RLHF Book（打基础）]] · [[image-generation/2026-12-24-flow-grpo|Flow-GRPO]] · [[image-foundation/2026-12-07-z-image|Z-Image（DPO + GRPO）]]
 - **参数高效微调**：[[llm/2026-12-21-lora|LoRA]]

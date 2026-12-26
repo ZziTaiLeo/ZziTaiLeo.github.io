@@ -18,6 +18,19 @@ title: 图像生成
 </style>
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="../image-generation/2026-12-24-flow-grpo">
+    <img class="kb-paper-thumb" src="../assets/flow-grpo/fig2-overview.png" alt="Flow-GRPO 总览" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">Flow-GRPO · 图像模型的 RL</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">2025-05</span>
+        <span class="kb-pill">港中文 · 清华 · 快手</span>
+        <span class="kb-pill">奖励作弊</span>
+        <span class="kb-pill-date">📝 2026-12-24</span>
+        <span class="kb-pill-status">进行中</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="../image-generation/2026-12-24-phyworld">
     <img class="kb-paper-thumb" src="../assets/phyworld/fig8-color-over-shape.png" alt="颜色、大小、速度都优先于形状" />
     <div class="kb-paper-body">
