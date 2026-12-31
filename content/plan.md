@@ -11,8 +11,9 @@ title: 学习计划
 
 | 论文 | 来源 | 开始日期 | 当前阶段 | 核心关注点 |
 | :--- | :--- | :---: | :--- | :--- |
-| [[llm/2026-12-25-rlhf-book\|RLHF Book]] | [arXiv:2504.12501](https://arxiv.org/abs/2504.12501) | 2026-12-25 | 🔄 第 1、3 章已完成，第 6 章在读 GRPO 和配套代码 | SFT 与 RL 的信号、优势、限幅、KL |
-| [[image-generation/2026-12-24-flow-grpo\|Flow-GRPO]] | [arXiv:2505.05470](https://arxiv.org/abs/2505.05470) | 2026-12-24 | ⏸ 宏观概览已整理，等读完 RLHF Book 第 6 章再精读 | ODE→SDE、奖励作弊、KL |
+| [[diffusion-math/2026-12-31-code-flow-matching\|读代码学扩散]] | [flow_matching](https://github.com/facebookresearch/flow_matching) · [tiny-diffusion](https://github.com/tanelp/tiny-diffusion) | 2026-12-30 | 🔄 第 1 关 Flow Matching ✅；接下来 DDPM → DDIM（动手改采样）→ 真实图片 | 训练四步、分步采样、只看当前状态 |
+| [[llm/2026-12-25-rlhf-book\|RLHF Book]] | [arXiv:2504.12501](https://arxiv.org/abs/2504.12501) | 2026-12-25 | 🔄 第 1、3 章，第 6 章 GRPO、第 7 章已完成（Q1–Q6）；接下来第 5、14 章 | SFT 与 RL 的信号、优势、限幅、KL |
+| [[image-generation/2026-12-24-flow-grpo\|Flow-GRPO]] | [arXiv:2505.05470](https://arxiv.org/abs/2505.05470) | 2026-12-24 | ✅ 宏观概览 + Q1–Q4 完成（2026-12-28） | ODE→SDE、奖励作弊、KL |
 | [[llm/2026-12-21-lora\|LoRA]] | [arXiv:2106.09685](https://arxiv.org/abs/2106.09685) | 2026-12-21 | ✅ 宏观 + 代码已整理（Q1–Q4） | 低秩改动量、初始化 / 缩放 / 合并、FLUX LoRA 挂层 |
 | [[image-foundation/2026-12-14-qwen-image-2-1\|Qwen-Image-2.1 (7B 因果单流 DiT)]] | [arXiv:2612.18943](https://arxiv.org/abs/2612.18943) | 2026-12-14 | ✅ 导读完成（价值有限，带走 3 个要点，不深挖） | 稀缺透明数据靠潜空间对齐搭便车、专家 RL + on-policy 蒸馏 |
 | [[multimodal/2026-12-14-qwen-svg\|Qwen-SVG]] | [arXiv:2612.15631](https://arxiv.org/abs/2612.15631) | 2026-12-14 | ⏹ 只做 Stage 1（宏观总结 + 问题清单），不再深入 | 代码即表示 |
@@ -52,19 +53,41 @@ title: 学习计划
 
 **B. RL 后训练** → 归入 `llm/`，知识点「RL 后训练」；Flow-GRPO 归入 `image-generation/`
 
-- [ ] **[[llm/2026-12-25-rlhf-book|RLHF Book]]**（[arXiv:2504.12501](https://arxiv.org/abs/2504.12501)）· Nathan Lambert · ⭐2.6k — 先打基础：第 1、3 章 ✅ → 第 6 章（GRPO）→ 第 5 章（奖励模型）→ 第 14 章（过度优化）
+- [ ] **[[llm/2026-12-25-rlhf-book|RLHF Book]]**（[arXiv:2504.12501](https://arxiv.org/abs/2504.12501)）· Nathan Lambert · ⭐2.6k — 先打基础：第 1、3 章 ✅ → 第 6 章（GRPO）、第 7 章 ✅ → 第 5 章（奖励模型）→ 第 14 章（过度优化）
 - [ ] **InstructGPT**（[arXiv:2203.02155](https://arxiv.org/abs/2203.02155)）· OpenAI · 引用约 33.6k — RLHF 起点
 - [ ] **DPO**（[arXiv:2305.18290](https://arxiv.org/abs/2305.18290)）· Stanford · 引用约 12.3k · ⭐2.9k — 不训奖励模型的偏好对齐
 - [ ] **DeepSeekMath（GRPO）**（[arXiv:2402.03300](https://arxiv.org/abs/2402.03300)）· DeepSeek · 引用约 12.4k · ⭐3.5k
 - [ ] **DeepSeek-R1**（[arXiv:2501.12948](https://arxiv.org/abs/2501.12948)）· DeepSeek · 引用约 6.9k · ⭐92k — 纯 RL 激发推理
 - [ ] **DAPO**（[arXiv:2503.14476](https://arxiv.org/abs/2503.14476)）· 字节 Seed / 清华 AIR · 引用约 4.5k · ⭐2.0k — 大规模 RL 工程改进
 - [ ] **Does RL Really Incentivize Reasoning…?**（[arXiv:2504.13837](https://arxiv.org/abs/2504.13837)）· 清华 LeapLab 等 · 引用约 1.4k · ⭐360 — RL 是教新能力还是挑出底座已有的
-- [ ] **[[image-generation/2026-12-24-flow-grpo|Flow-GRPO]]**（[arXiv:2505.05470](https://arxiv.org/abs/2505.05470)）· 港中文 MMLab / 快手等 · 引用约 910 · ⭐2.6k — GRPO 搬到图像 flow 模型，接回主线
+- [x] **[[image-generation/2026-12-24-flow-grpo|Flow-GRPO]]**（[arXiv:2505.05470](https://arxiv.org/abs/2505.05470)）· 港中文 MMLab / 快手等 · 引用约 910 · ⭐2.6k — GRPO 搬到图像 flow 模型，接回主线
 
 **C. 视频与世界模型** → 读到时新建 `world-model/` 类别
 
 - [ ] **V-JEPA 2**（[arXiv:2506.09985](https://arxiv.org/abs/2506.09985)）· Meta FAIR · 引用约 1.9k · ⭐5.0k — 接 [[concepts/JEPA|JEPA]]
 - [ ] **Genie**（[arXiv:2402.15391](https://arxiv.org/abs/2402.15391)）· DeepMind · 引用约 1.3k — 无标注视频学可交互世界模型
+
+**D. 近期论文：数据、基座、世界模型**（2026-12-29 加入）→ 先宏观概览，值得的再精读
+
+> 都是 2026 年 10–12 月的新论文，基本还没有引用数据。排序看机构、实验扎实程度、开源情况，再兼顾和当前重心的关系。
+
+- [x] **WeLM-Image**（[arXiv:2611.07392](https://arxiv.org/abs/2611.07392)）· 微信视觉 — 视觉词表 + 图像聚类，把概念图谱用到数据配比上
+- [x] **MARINER**（[arXiv:2612.28402](https://arxiv.org/abs/2612.28402)）· Stanford（Percy Liang 组）— 小而精的数据重复多少遍开始有害
+- [x] **Hy-Nomas**（[arXiv:2610.36729](https://arxiv.org/abs/2610.36729)）· 腾讯混元 · ⭐661 — 能用文字和镜头连续操控的视频世界
+- [x] **How World Models Misjudge Actions**（[arXiv:2612.32755](https://arxiv.org/abs/2612.32755)）· ICLR 2027 · Johns Hopkins — 世界模型为什么判错动作的后果
+- [x] **Mind the Tail**（[arXiv:2610.21007](https://arxiv.org/abs/2610.21007)）· UT Austin / OSU / MIT 等 — 按概念覆盖挑数据，补长尾
+- [x] **Reading, Not Adapting**（[arXiv:2611.34719](https://arxiv.org/abs/2611.34719)）· 复旦 · ⭐16 — 冻结底座、读中间层做 AIGC 检测；做检测测试时再看
+
+🔖 2026-12-30 六篇都已粗读，见 [[quick-reads/2026-12-30-data-base-world|粗读速记：数据、基座、世界模型]]
+
+**E. 近期论文：概念剂量、整图检测、局部偏好**（2026-12-30 加入）→ 只做宏观概览
+
+- [x] **概念级 Scaling Law**（[arXiv:2612.32625](https://arxiv.org/abs/2612.32625)）· Stanford / Juelich — 每个概念要看多少次才学会
+- [x] **OneReal**（[arXiv:2612.43231](https://arxiv.org/abs/2612.43231)）· 暨南大学 — 一张真图造四张，训练整图检测器
+- [x] **RePair**（[arXiv:2612.24868](https://arxiv.org/abs/2612.24868)）· 电子科大等 — 按区域学好坏的 DPO
+- [x] **FutureBench**（[arXiv:2612.30021](https://arxiv.org/abs/2612.30021)）· 中国科大 — 新照片 + 压缩对齐的检测考卷；后续自己跑一遍
+
+🔖 2026-12-30 四篇都已粗读，见 [[quick-reads/2026-12-30-concept-detect-rl|粗读速记：概念剂量、整图检测、局部偏好]]
 
 ## 复习日程
 
@@ -88,6 +111,8 @@ title: 学习计划
 - [[image-generation/2026-12-24-analytic-creativity|Analytic Theory of Creativity]]
 - [[image-generation/2026-12-24-compositional-abilities|Compositional Abilities]]
 - [[image-generation/2026-12-24-diffusion-dont-memorize|Why Diffusion Models Don't Memorize]]
+- 数据、基座、世界模型六篇，见 [[quick-reads/2026-12-30-data-base-world|粗读速记]]
+- 概念剂量、整图检测、局部偏好四篇，见 [[quick-reads/2026-12-30-concept-detect-rl|粗读速记]]（以后的粗读都放 [[quick-reads/index|粗读速记]]）
 
 ## 已完成
 

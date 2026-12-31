@@ -28,7 +28,8 @@ title: 分类索引
 - [[image-editing/index|✂️ 图像编辑]] — [[image-foundation/2026-12-07-z-image|Z-Image-Edit]] · [[image-generation/2026-12-12-code-as-pixels|Code as Pixels]]
 - [[llm/index|🧠 大语言模型]] — [[llm/2026-12-25-rlhf-book|RLHF Book]] · [[llm/2026-12-21-lora|LoRA]] · [[llm/2026-12-21-physics-of-lms-3-1|Physics of LMs 3.1]] · [[llm/2026-12-23-physics-of-lms-3-3|Physics of LMs 3.3]]
 - [[multimodal/index|🌐 多模态与推理]] — [[image-generation/2026-12-12-code-as-pixels|Code as Pixels（VLM 编码 Agent）]] · [[multimodal/2026-12-17-siglip2|SigLIP 2]] · [[multimodal/2026-12-23-no-zero-shot|No "Zero-Shot"]]
-- [[diffusion-math/index|∂ 扩散数学]] — *(待补充：DDPM → DDIM → Score SDE → Flow Matching → Rectified Flow)*
+- [[quick-reads/index|🔖 粗读速记]] — [[quick-reads/2026-12-30-data-base-world|数据、基座、世界模型（WeLM-Image · Mind the Tail · MARINER · ReMoT · Hy-Nomas · Misjudge Actions）]] · [[quick-reads/2026-12-30-concept-detect-rl|概念剂量、整图检测、局部偏好（OneReal · FutureBench · 概念级 Scaling Law · RePair）]]
+- [[diffusion-math/index|∂ 扩散数学]] — [[diffusion-math/overview|主线总览]] · [[diffusion-math/ddpm|DDPM（手推中）]] · [[diffusion-math/2026-12-31-code-flow-matching|读代码学扩散（一）：Flow Matching]]
 
 ## 按来源 / 机构
 

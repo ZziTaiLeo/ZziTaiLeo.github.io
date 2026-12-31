@@ -186,12 +186,19 @@ title: ZziTaiLeo 知识库
     </div>
     <span class="kb-cat-sub">VLM · 统一理解生成 · Agent</span>
   </a>
+  <a class="kb-cat internal" href="./quick-reads/">
+    <div class="kb-cat-head">
+      <span class="kb-cat-title">🔖 粗读速记</span>
+      <span class="kb-badge">10 篇</span>
+    </div>
+    <span class="kb-cat-sub">只看大意 · 没有 Q&amp;A · 供引用</span>
+  </a>
   <a class="kb-cat internal" href="./diffusion-math/">
     <div class="kb-cat-head">
       <span class="kb-cat-title">∂ 扩散数学</span>
-      <span class="kb-badge">待补充</span>
+      <span class="kb-badge">进行中</span>
     </div>
-    <span class="kb-cat-sub">DDPM · DDIM · Flow Matching 手推</span>
+    <span class="kb-cat-sub">DDPM · DDIM · Flow Matching 手推 + 读代码</span>
   </a>
 </div>
 
@@ -256,6 +263,18 @@ title: ZziTaiLeo 知识库
 ## 论文画廊
 
 <div class="kb-papers">
+  <a class="kb-paper-card internal" href="./diffusion-math/2026-12-31-code-flow-matching">
+    <img class="kb-paper-thumb" src="./assets/diffusion-code/fm-steps8.png" alt="读代码学扩散 · Flow Matching" />
+    <div class="kb-paper-body">
+      <div class="kb-paper-title">读代码学扩散 · Flow Matching</div>
+      <div class="kb-meta-row">
+        <span class="kb-pill">Meta 官方代码</span>
+        <span class="kb-pill">训练四步</span>
+        <span class="kb-pill-date">📝 2026-12-31</span>
+        <span class="kb-pill-status">进行中</span>
+      </div>
+    </div>
+  </a>
   <a class="kb-paper-card internal" href="./llm/2026-12-25-rlhf-book">
     <img class="kb-paper-thumb" src="./assets/rlhf-book/fig25-grpo.png" alt="GRPO 架构" />
     <div class="kb-paper-body">

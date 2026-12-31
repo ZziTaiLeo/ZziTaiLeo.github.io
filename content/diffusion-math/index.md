@@ -1,7 +1,7 @@
 ---
 title: 扩散数学
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-31
 ---
 
 扩散模型与 Flow Matching 的数学主线：DDPM、DDIM、Score SDE、Flow Matching 这类**需要手写推导**的论文放在这里。读完这一组，再回看 [[image-foundation/2026-12-07-z-image|Z-Image]] 的 Flow Matching 训练目标、logit-normal 时间采样和 DMD 里的 score，就都能对上。
@@ -30,6 +30,12 @@ flowchart LR
 | 3 | Score SDE（Song et al., 2020，[arXiv:2011.13456](https://arxiv.org/abs/2011.13456)）*选读* | VP / VE SDE、逆向 SDE、概率流 ODE | ⏳ 待读 |
 | 4 | Flow Matching（Lipman et al., 2022，[arXiv:2210.02747](https://arxiv.org/abs/2210.02747)） | 条件 FM 与边缘 FM 梯度等价 | ⏳ 待读 |
 | 5 | Rectified Flow（Liu et al., 2022，[arXiv:2209.03003](https://arxiv.org/abs/2209.03003)） | 直线插值、Reflow | ⏳ 待读 |
+
+## 💻 读代码
+
+| 笔记 | 内容 | 状态 |
+| :--- | :--- | :---: |
+| [[diffusion-math/2026-12-31-code-flow-matching\|读代码学扩散（一）：Flow Matching 只有四步]] | 训练四步、`forward` / `step`、为什么要分步走、和 DDIM 的关系 | 🔄 第 1 关完成，接着看 DDPM |
 
 ## ✍️ 这一类论文怎么读
 
